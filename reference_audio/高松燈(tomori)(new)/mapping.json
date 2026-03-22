@@ -1,0 +1,1521 @@
+[
+  {
+    "id": 1,
+    "audio_file": "1.mp3",
+    "text_file": "1.txt",
+    "text": "…………バンド。怖かったけど……もう一度、やりたかったから",
+    "source_audio": "reference_audio/高松燈(tomori)/…………バンド。怖かったけど……もう一度、やりたかったから.mp3"
+  },
+  {
+    "id": 2,
+    "audio_file": "2.mp3",
+    "text_file": "2.txt",
+    "text": "……あ。あのちゃんからメッセージ……そろそろ……着くみたいです",
+    "source_audio": "reference_audio/高松燈(tomori)/……あ。あのちゃんからメッセージ……そろそろ……着くみたいです.mp3"
+  },
+  {
+    "id": 3,
+    "audio_file": "3.mp3",
+    "text_file": "3.txt",
+    "text": "……あれはこぐま座で、あっちはうしかい座。あそこで光ってるのは……",
+    "source_audio": "reference_audio/高松燈(tomori)/……あれはこぐま座で、あっちはうしかい座。あそこで光ってるのは…….mp3"
+  },
+  {
+    "id": 4,
+    "audio_file": "4.mp3",
+    "text_file": "4.txt",
+    "text": "……ううん。愛音ちゃんも、バンド……",
+    "source_audio": "reference_audio/高松燈(tomori)/……ううん。愛音ちゃんも、バンド…….mp3"
+  },
+  {
+    "id": 5,
+    "audio_file": "5.mp3",
+    "text_file": "5.txt",
+    "text": "……ううん。雨の日が嫌いなそよちゃんのことは、昔から知ってる気がする",
+    "source_audio": "reference_audio/高松燈(tomori)/……ううん。雨の日が嫌いなそよちゃんのことは、昔から知ってる気がする.mp3"
+  },
+  {
+    "id": 6,
+    "audio_file": "6.mp3",
+    "text_file": "6.txt",
+    "text": "……それでも、みんなと一生バンドやりたい。何回転んでも、迷っても……",
+    "source_audio": "reference_audio/高松燈(tomori)/……それでも、みんなと一生バンドやりたい。何回転んでも、迷っても…….mp3"
+  },
+  {
+    "id": 7,
+    "audio_file": "7.mp3",
+    "text_file": "7.txt",
+    "text": "……でも、スタジオだと緊張して……こことは違うから……",
+    "source_audio": "reference_audio/高松燈(tomori)/……でも、スタジオだと緊張して……こことは違うから…….mp3"
+  },
+  {
+    "id": 8,
+    "audio_file": "8.mp3",
+    "text_file": "8.txt",
+    "text": "……どうして、ベースの人、連れてきたの……？",
+    "source_audio": "reference_audio/高松燈(tomori)/……どうして、ベースの人、連れてきたの……？.mp3"
+  },
+  {
+    "id": 9,
+    "audio_file": "9.mp3",
+    "text_file": "9.txt",
+    "text": "……どのそよちゃんも嘘じゃない、本当のそよちゃんだって思ったから",
+    "source_audio": "reference_audio/高松燈(tomori)/……どのそよちゃんも嘘じゃない、本当のそよちゃんだって思ったから.mp3"
+  },
+  {
+    "id": 10,
+    "audio_file": "10.mp3",
+    "text_file": "10.txt",
+    "text": "……みんな、全然違うなって、思って……人も、音も、全部違って",
+    "source_audio": "reference_audio/高松燈(tomori)/……みんな、全然違うなって、思って……人も、音も、全部違って.mp3"
+  },
+  {
+    "id": 11,
+    "audio_file": "11.mp3",
+    "text_file": "11.txt",
+    "text": "……みんなみたいに、生きたいのに……！人間に、なりたい！！",
+    "source_audio": "reference_audio/高松燈(tomori)/……みんなみたいに、生きたいのに……！人間に、なりたい！！.mp3"
+  },
+  {
+    "id": 12,
+    "audio_file": "12.mp3",
+    "text_file": "12.txt",
+    "text": "……フィッシュバーガーと、アボカドバーガー……どっちに……",
+    "source_audio": "reference_audio/高松燈(tomori)/……フィッシュバーガーと、アボカドバーガー……どっちに…….mp3"
+  },
+  {
+    "id": 13,
+    "audio_file": "13.mp3",
+    "text_file": "13.txt",
+    "text": "……傷つかずに一生は、無理。傷だらけ……泥だらけになって、いっぱい、もがかなきゃ……",
+    "source_audio": "reference_audio/高松燈(tomori)/……傷つかずに一生は、無理。傷だらけ……泥だらけになって、いっぱい、もがかなきゃ…….mp3"
+  },
+  {
+    "id": 14,
+    "audio_file": "14.mp3",
+    "text_file": "14.txt",
+    "text": "……前の部長さんが、日誌に、書いてくれてて。『ちゃんと活動実績を生徒会に報告しておけば平気だよ』って",
+    "source_audio": "reference_audio/高松燈(tomori)/……前の部長さんが、日誌に、書いてくれてて。『ちゃんと活動実績を生徒会に報告しておけば平気だよ』って.mp3"
+  },
+  {
+    "id": 15,
+    "audio_file": "15.mp3",
+    "text_file": "15.txt",
+    "text": "……愛音ちゃんは進んでる。行き止まりになっても、ちゃんと道を探して……進もうとしてる……",
+    "source_audio": "reference_audio/高松燈(tomori)/……愛音ちゃんは進んでる。行き止まりになっても、ちゃんと道を探して……進もうとしてる…….mp3"
+  },
+  {
+    "id": 16,
+    "audio_file": "16.mp3",
+    "text_file": "16.txt",
+    "text": "……楽奈ちゃんのこと、まだわからないこと多いけど、少しずつわかっていけたらなって思ってます",
+    "source_audio": "reference_audio/高松燈(tomori)/……楽奈ちゃんのこと、まだわからないこと多いけど、少しずつわかっていけたらなって思ってます.mp3"
+  },
+  {
+    "id": 17,
+    "audio_file": "17.mp3",
+    "text_file": "17.txt",
+    "text": "……立希ちゃん。DTMって、いつから勉強してたの……？",
+    "source_audio": "reference_audio/高松燈(tomori)/……立希ちゃん。DTMって、いつから勉強してたの……？.mp3"
+  },
+  {
+    "id": 18,
+    "audio_file": "18.mp3",
+    "text_file": "18.txt",
+    "text": "……言いたいこととか、気持ち、とか。うたなら伝わるって、言ってもらえて",
+    "source_audio": "reference_audio/高松燈(tomori)/……言いたいこととか、気持ち、とか。うたなら伝わるって、言ってもらえて.mp3"
+  },
+  {
+    "id": 19,
+    "audio_file": "19.mp3",
+    "text_file": "19.txt",
+    "text": "……誰も悪くないなら、なんで解散したの？",
+    "source_audio": "reference_audio/高松燈(tomori)/……誰も悪くないなら、なんで解散したの？.mp3"
+  },
+  {
+    "id": 20,
+    "audio_file": "20.mp3",
+    "text_file": "20.txt",
+    "text": "……！『ここから先は、未来の天文部員である君に託す』……",
+    "source_audio": "reference_audio/高松燈(tomori)/……！『ここから先は、未来の天文部員である君に託す』…….mp3"
+  },
+  {
+    "id": 21,
+    "audio_file": "21.mp3",
+    "text_file": "21.txt",
+    "text": "……！うん。その時は、みんなにいろいろ教えてもらいたいな",
+    "source_audio": "reference_audio/高松燈(tomori)/……！うん。その時は、みんなにいろいろ教えてもらいたいな.mp3"
+  },
+  {
+    "id": 22,
+    "audio_file": "22.mp3",
+    "text_file": "22.txt",
+    "text": "……！そっか……それなら、一緒に探そう。立希ちゃんが気に入る絆創膏……！",
+    "source_audio": "reference_audio/高松燈(tomori)/……！そっか……それなら、一緒に探そう。立希ちゃんが気に入る絆創膏……！.mp3"
+  },
+  {
+    "id": 23,
+    "audio_file": "23.mp3",
+    "text_file": "23.txt",
+    "text": "……！買ってみる。ありがとう、そよちゃん",
+    "source_audio": "reference_audio/高松燈(tomori)/……！買ってみる。ありがとう、そよちゃん.mp3"
+  },
+  {
+    "id": 24,
+    "audio_file": "24.mp3",
+    "text_file": "24.txt",
+    "text": "……？じゃあ、何で練習、来てくれたの……？",
+    "source_audio": "reference_audio/高松燈(tomori)/……？じゃあ、何で練習、来てくれたの……？.mp3"
+  },
+  {
+    "id": 25,
+    "audio_file": "25.mp3",
+    "text_file": "25.txt",
+    "text": "……？立希ちゃん、なんで向こう向くの……？",
+    "source_audio": "reference_audio/高松燈(tomori)/……？立希ちゃん、なんで向こう向くの……？.mp3"
+  },
+  {
+    "id": 26,
+    "audio_file": "26.mp3",
+    "text_file": "26.txt",
+    "text": "『あの子の問題でもある』って何のことだったのかな、って……",
+    "source_audio": "reference_audio/高松燈(tomori)/『あの子の問題でもある』って何のことだったのかな、って…….mp3"
+  },
+  {
+    "id": 27,
+    "audio_file": "27.mp3",
+    "text_file": "27.txt",
+    "text": "『かつて手を引いてくれた人がいて』『一緒にうたう人がいて』『僕が壊してしまった』",
+    "source_audio": "reference_audio/高松燈(tomori)/『かつて手を引いてくれた人がいて』『一緒にうたう人がいて』『僕が壊してしまった』.mp3"
+  },
+  {
+    "id": 28,
+    "audio_file": "28.mp3",
+    "text_file": "28.txt",
+    "text": "『ここから先は、未来の天文部員である君に託す』……だから、頑張らなきゃ",
+    "source_audio": "reference_audio/高松燈(tomori)/『ここから先は、未来の天文部員である君に託す』……だから、頑張らなきゃ.mp3"
+  },
+  {
+    "id": 29,
+    "audio_file": "29.mp3",
+    "text_file": "29.txt",
+    "text": "『ごめんなさいたいせつなひと』『伝えたい思いはいつも喉が張り付いて声にならないから』",
+    "source_audio": "reference_audio/高松燈(tomori)/『ごめんなさいたいせつなひと』『伝えたい思いはいつも喉が張り付いて声にならないから』.mp3"
+  },
+  {
+    "id": 30,
+    "audio_file": "30.mp3",
+    "text_file": "30.txt",
+    "text": "『ごーすと合唱団』、『食パンのおふとん』、『動く点Pを追いかけて』……",
+    "source_audio": "reference_audio/高松燈(tomori)/『ごーすと合唱団』、『食パンのおふとん』、『動く点Pを追いかけて』…….mp3"
+  },
+  {
+    "id": 31,
+    "audio_file": "31.mp3",
+    "text_file": "31.txt",
+    "text": "『僕には世界がとおくて』『ひとりぼっちの星をぐるぐるぐるぐる』",
+    "source_audio": "reference_audio/高松燈(tomori)/『僕には世界がとおくて』『ひとりぼっちの星をぐるぐるぐるぐる』.mp3"
+  },
+  {
+    "id": 32,
+    "audio_file": "32.mp3",
+    "text_file": "32.txt",
+    "text": "『待ってるから』ってメッセージがたくさん来たけど、一度も返せないまま、時間だけが過ぎて……",
+    "source_audio": "reference_audio/高松燈(tomori)/『待ってるから』ってメッセージがたくさん来たけど、一度も返せないまま、時間だけが過ぎて…….mp3"
+  },
+  {
+    "id": 33,
+    "audio_file": "33.mp3",
+    "text_file": "33.txt",
+    "text": "『精一杯背伸びしたって』『にんげんになれなかった』『春の陽だまりは――』……？",
+    "source_audio": "reference_audio/高松燈(tomori)/『精一杯背伸びしたって』『にんげんになれなかった』『春の陽だまりは――』……？.mp3"
+  },
+  {
+    "id": 34,
+    "audio_file": "34.mp3",
+    "text_file": "34.txt",
+    "text": "『迷子になって』『回り道をして』『それでも進む人がいて』",
+    "source_audio": "reference_audio/高松燈(tomori)/『迷子になって』『回り道をして』『それでも進む人がいて』.mp3"
+  },
+  {
+    "id": 35,
+    "audio_file": "35.mp3",
+    "text_file": "35.txt",
+    "text": "『頑張ってね』って……香澄さんと……あと、ボーカルの人たちに……",
+    "source_audio": "reference_audio/高松燈(tomori)/『頑張ってね』って……香澄さんと……あと、ボーカルの人たちに…….mp3"
+  },
+  {
+    "id": 36,
+    "audio_file": "36.mp3",
+    "text_file": "36.txt",
+    "text": "あ……ううん。あのちゃんは、悪くない、から……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……ううん。あのちゃんは、悪くない、から…….mp3"
+  },
+  {
+    "id": 37,
+    "audio_file": "37.mp3",
+    "text_file": "37.txt",
+    "text": "あ……うん。ころころしてて、形もちょっと、星みたいで",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……うん。ころころしてて、形もちょっと、星みたいで.mp3"
+  },
+  {
+    "id": 38,
+    "audio_file": "38.mp3",
+    "text_file": "38.txt",
+    "text": "あ……でも、一個だけ。ピンクの中に、水色があって……！",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……でも、一個だけ。ピンクの中に、水色があって……！.mp3"
+  },
+  {
+    "id": 39,
+    "audio_file": "39.mp3",
+    "text_file": "39.txt",
+    "text": "あ……ライブで最後まで、疲れずに歌えると……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……ライブで最後まで、疲れずに歌えると…….mp3"
+  },
+  {
+    "id": 40,
+    "audio_file": "40.mp3",
+    "text_file": "40.txt",
+    "text": "あ……今日のお弁当、ふりかけがついてる……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……今日のお弁当、ふりかけがついてる…….mp3"
+  },
+  {
+    "id": 41,
+    "audio_file": "41.mp3",
+    "text_file": "41.txt",
+    "text": "あ……！絆創膏、楽屋に……！あのちゃん、早く戻ろう……！",
+    "source_audio": "reference_audio/高松燈(tomori)/あ……！絆創膏、楽屋に……！あのちゃん、早く戻ろう……！.mp3"
+  },
+  {
+    "id": 42,
+    "audio_file": "42.mp3",
+    "text_file": "42.txt",
+    "text": "あ、えと……その日は家の用事があって……立希ちゃん……ごめん……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、えと……その日は家の用事があって……立希ちゃん……ごめん…….mp3"
+  },
+  {
+    "id": 43,
+    "audio_file": "43.mp3",
+    "text_file": "43.txt",
+    "text": "あ、えと……なんていうか楽奈ちゃんのギターの音、何か伝えたがってる気がして……それで……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、えと……なんていうか楽奈ちゃんのギターの音、何か伝えたがってる気がして……それで…….mp3"
+  },
+  {
+    "id": 44,
+    "audio_file": "44.mp3",
+    "text_file": "44.txt",
+    "text": "あ、えと……変じゃない、です。むしろ……嬉しい",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、えと……変じゃない、です。むしろ……嬉しい.mp3"
+  },
+  {
+    "id": 45,
+    "audio_file": "45.mp3",
+    "text_file": "45.txt",
+    "text": "あ、その……説明……声と、喋り方が……わかりやすいなって……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、その……説明……声と、喋り方が……わかりやすいなって…….mp3"
+  },
+  {
+    "id": 46,
+    "audio_file": "46.mp3",
+    "text_file": "46.txt",
+    "text": "あ、それはそうじゃなくて、ラムネと絆創膏がコラボしてて……！",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、それはそうじゃなくて、ラムネと絆創膏がコラボしてて……！.mp3"
+  },
+  {
+    "id": 47,
+    "audio_file": "47.mp3",
+    "text_file": "47.txt",
+    "text": "あ、石が落ちてる……かわいい形……桜の花びらみたい",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、石が落ちてる……かわいい形……桜の花びらみたい.mp3"
+  },
+  {
+    "id": 48,
+    "audio_file": "48.mp3",
+    "text_file": "48.txt",
+    "text": "あ、立希ちゃんもそばにいてくれます。すごく、バンドのこといっぱい考えてくれて……",
+    "source_audio": "reference_audio/高松燈(tomori)/あ、立希ちゃんもそばにいてくれます。すごく、バンドのこといっぱい考えてくれて…….mp3"
+  },
+  {
+    "id": 49,
+    "audio_file": "49.mp3",
+    "text_file": "49.txt",
+    "text": "あっ、これ……模様が入ってる。マーブル石だ",
+    "source_audio": "reference_audio/高松燈(tomori)/あっ、これ……模様が入ってる。マーブル石だ.mp3"
+  },
+  {
+    "id": 50,
+    "audio_file": "50.mp3",
+    "text_file": "50.txt",
+    "text": "あっ。みんなっていうのは、あのちゃんと、楽奈ちゃんと、そよちゃんと、立希ちゃんで",
+    "source_audio": "reference_audio/高松燈(tomori)/あっ。みんなっていうのは、あのちゃんと、楽奈ちゃんと、そよちゃんと、立希ちゃんで.mp3"
+  },
+  {
+    "id": 51,
+    "audio_file": "51.mp3",
+    "text_file": "51.txt",
+    "text": "あの……っ、こっちのヒゲペンギンも……あげる",
+    "source_audio": "reference_audio/高松燈(tomori)/あの……っ、こっちのヒゲペンギンも……あげる.mp3"
+  },
+  {
+    "id": 52,
+    "audio_file": "52.mp3",
+    "text_file": "52.txt",
+    "text": "あの……今日来るかどうかって、……わかりますか……？",
+    "source_audio": "reference_audio/高松燈(tomori)/あの……今日来るかどうかって、……わかりますか……？.mp3"
+  },
+  {
+    "id": 53,
+    "audio_file": "53.mp3",
+    "text_file": "53.txt",
+    "text": "あの……私たち、みんな迷子で。目の前のことに、いつも迷ってて……",
+    "source_audio": "reference_audio/高松燈(tomori)/あの……私たち、みんな迷子で。目の前のことに、いつも迷ってて…….mp3"
+  },
+  {
+    "id": 54,
+    "audio_file": "54.mp3",
+    "text_file": "54.txt",
+    "text": "あの、凛々子さんは雨……好きですか？",
+    "source_audio": "reference_audio/高松燈(tomori)/あの、凛々子さんは雨……好きですか？.mp3"
+  },
+  {
+    "id": 55,
+    "audio_file": "55.mp3",
+    "text_file": "55.txt",
+    "text": "あのちゃん、ごめん……またあとで教えて……コスメ",
+    "source_audio": "reference_audio/高松燈(tomori)/あのちゃん、ごめん……またあとで教えて……コスメ.mp3"
+  },
+  {
+    "id": 56,
+    "audio_file": "56.mp3",
+    "text_file": "56.txt",
+    "text": "あのちゃん。もう一回説明、聞きたい……途中からわからなくなって……",
+    "source_audio": "reference_audio/高松燈(tomori)/あのちゃん。もう一回説明、聞きたい……途中からわからなくなって…….mp3"
+  },
+  {
+    "id": 57,
+    "audio_file": "57.mp3",
+    "text_file": "57.txt",
+    "text": "あのちゃんが、前に言ってた……タンバリンとか、トライアングルとか……",
+    "source_audio": "reference_audio/高松燈(tomori)/あのちゃんが、前に言ってた……タンバリンとか、トライアングルとか…….mp3"
+  },
+  {
+    "id": 58,
+    "audio_file": "58.mp3",
+    "text_file": "58.txt",
+    "text": "あのちゃんは今日日直で……いろいろ頼まれてたから、先に１人で……",
+    "source_audio": "reference_audio/高松燈(tomori)/あのちゃんは今日日直で……いろいろ頼まれてたから、先に１人で…….mp3"
+  },
+  {
+    "id": 59,
+    "audio_file": "59.mp3",
+    "text_file": "59.txt",
+    "text": "あの日は、よく晴れていて。あのちゃんも、楽奈ちゃんも、隣で楽しそうにギター弾いてて",
+    "source_audio": "reference_audio/高松燈(tomori)/あの日は、よく晴れていて。あのちゃんも、楽奈ちゃんも、隣で楽しそうにギター弾いてて.mp3"
+  },
+  {
+    "id": 60,
+    "audio_file": "60.mp3",
+    "text_file": "60.txt",
+    "text": "あの時……うまく歌えなくて。みんなバラバラになって",
+    "source_audio": "reference_audio/高松燈(tomori)/あの時……うまく歌えなくて。みんなバラバラになって.mp3"
+  },
+  {
+    "id": 61,
+    "audio_file": "61.mp3",
+    "text_file": "61.txt",
+    "text": "あるのにさわれなくなってしまって。見えるのになくなってしまって",
+    "source_audio": "reference_audio/高松燈(tomori)/あるのにさわれなくなってしまって。見えるのになくなってしまって.mp3"
+  },
+  {
+    "id": 62,
+    "audio_file": "62.mp3",
+    "text_file": "62.txt",
+    "text": "いい写真かどうかはわからないけど、この写真はすごく今の自分たちな感じがする……",
+    "source_audio": "reference_audio/高松燈(tomori)/いい写真かどうかはわからないけど、この写真はすごく今の自分たちな感じがする…….mp3"
+  },
+  {
+    "id": 63,
+    "audio_file": "63.mp3",
+    "text_file": "63.txt",
+    "text": "いろんな種類があってね……青空に、夜空に……あと、これ……！",
+    "source_audio": "reference_audio/高松燈(tomori)/いろんな種類があってね……青空に、夜空に……あと、これ……！.mp3"
+  },
+  {
+    "id": 64,
+    "audio_file": "64.mp3",
+    "text_file": "64.txt",
+    "text": "ううん……そよちゃんがそう言ってくれるの、嬉しくて……",
+    "source_audio": "reference_audio/高松燈(tomori)/ううん……そよちゃんがそう言ってくれるの、嬉しくて…….mp3"
+  },
+  {
+    "id": 65,
+    "audio_file": "65.mp3",
+    "text_file": "65.txt",
+    "text": "ううん……でも、やってる人は、すごいなって……",
+    "source_audio": "reference_audio/高松燈(tomori)/ううん……でも、やってる人は、すごいなって…….mp3"
+  },
+  {
+    "id": 66,
+    "audio_file": "66.mp3",
+    "text_file": "66.txt",
+    "text": "ううん……変なこと言ったのは、私だから",
+    "source_audio": "reference_audio/高松燈(tomori)/ううん……変なこと言ったのは、私だから.mp3"
+  },
+  {
+    "id": 67,
+    "audio_file": "67.mp3",
+    "text_file": "67.txt",
+    "text": "ううん……持ってた花が風に飛ばされて……手を伸ばしただけ……",
+    "source_audio": "reference_audio/高松燈(tomori)/ううん……持ってた花が風に飛ばされて……手を伸ばしただけ…….mp3"
+  },
+  {
+    "id": 68,
+    "audio_file": "68.mp3",
+    "text_file": "68.txt",
+    "text": "うん、カッコよかった……あと、楽奈ちゃんと似てた気がする",
+    "source_audio": "reference_audio/高松燈(tomori)/うん、カッコよかった……あと、楽奈ちゃんと似てた気がする.mp3"
+  },
+  {
+    "id": 69,
+    "audio_file": "69.mp3",
+    "text_file": "69.txt",
+    "text": "うん、同じの持ってる……！立希ちゃん、なんでわかったの？",
+    "source_audio": "reference_audio/高松燈(tomori)/うん、同じの持ってる……！立希ちゃん、なんでわかったの？.mp3"
+  },
+  {
+    "id": 70,
+    "audio_file": "70.mp3",
+    "text_file": "70.txt",
+    "text": "えと……紅茶、飲んだので……いつもみたいに歌えた、と思います",
+    "source_audio": "reference_audio/高松燈(tomori)/えと……紅茶、飲んだので……いつもみたいに歌えた、と思います.mp3"
+  },
+  {
+    "id": 71,
+    "audio_file": "71.mp3",
+    "text_file": "71.txt",
+    "text": "えと、高校１年生で……羽丘です。あのちゃんと同じクラスです",
+    "source_audio": "reference_audio/高松燈(tomori)/えと、高校１年生で……羽丘です。あのちゃんと同じクラスです.mp3"
+  },
+  {
+    "id": 72,
+    "audio_file": "72.mp3",
+    "text_file": "72.txt",
+    "text": "お店で見つけた。いい色だなって……だから、えっと……誕生日プレゼント……",
+    "source_audio": "reference_audio/高松燈(tomori)/お店で見つけた。いい色だなって……だから、えっと……誕生日プレゼント…….mp3"
+  },
+  {
+    "id": 73,
+    "audio_file": "73.mp3",
+    "text_file": "73.txt",
+    "text": "お母さんが、職場でもらってきて。……友達と、分けてって",
+    "source_audio": "reference_audio/高松燈(tomori)/お母さんが、職場でもらってきて。……友達と、分けてって.mp3"
+  },
+  {
+    "id": 74,
+    "audio_file": "74.mp3",
+    "text_file": "74.txt",
+    "text": "お母さんにすごく優しくて、いいなって",
+    "source_audio": "reference_audio/高松燈(tomori)/お母さんにすごく優しくて、いいなって.mp3"
+  },
+  {
+    "id": 75,
+    "audio_file": "75.mp3",
+    "text_file": "75.txt",
+    "text": "お母さんに負担かけないようにってなんでもしてあげてるそよちゃん……私たちと一緒にトランプするそよちゃん……今日は、２人のそよちゃんに会えた感じがして",
+    "source_audio": "reference_audio/高松燈(tomori)/お母さんに負担かけないようにってなんでもしてあげてるそよちゃん……私たちと一緒にトランプするそよちゃん……今日は、２人のそよちゃんに会えた感じがして.mp3"
+  },
+  {
+    "id": 76,
+    "audio_file": "76.mp3",
+    "text_file": "76.txt",
+    "text": "こっちのかわいい模様の絆創膏は、あのちゃんが喜んでくれそう……",
+    "source_audio": "reference_audio/高松燈(tomori)/こっちのかわいい模様の絆創膏は、あのちゃんが喜んでくれそう…….mp3"
+  },
+  {
+    "id": 77,
+    "audio_file": "77.mp3",
+    "text_file": "77.txt",
+    "text": "こっちは……おにぎりみたい……さっきのより、薄くて柔らかい……",
+    "source_audio": "reference_audio/高松燈(tomori)/こっちは……おにぎりみたい……さっきのより、薄くて柔らかい…….mp3"
+  },
+  {
+    "id": 78,
+    "audio_file": "78.mp3",
+    "text_file": "78.txt",
+    "text": "この前、そよちゃんとも、そういう話をして……そしたら、そよちゃんも……同じ気持ちだって",
+    "source_audio": "reference_audio/高松燈(tomori)/この前、そよちゃんとも、そういう話をして……そしたら、そよちゃんも……同じ気持ちだって.mp3"
+  },
+  {
+    "id": 79,
+    "audio_file": "79.mp3",
+    "text_file": "79.txt",
+    "text": "これ、スイートピー……！ひらひらしてて、蝶みたいで……こっちはコスモスとハナカマキリ……！",
+    "source_audio": "reference_audio/高松燈(tomori)/これ、スイートピー……！ひらひらしてて、蝶みたいで……こっちはコスモスとハナカマキリ……！.mp3"
+  },
+  {
+    "id": 80,
+    "audio_file": "80.mp3",
+    "text_file": "80.txt",
+    "text": "これじゃ、だめ……もっと上手く、歌わなきゃ……！",
+    "source_audio": "reference_audio/高松燈(tomori)/これじゃ、だめ……もっと上手く、歌わなきゃ……！.mp3"
+  },
+  {
+    "id": 81,
+    "audio_file": "81.mp3",
+    "text_file": "81.txt",
+    "text": "これは、涙の形……？つるつるで、硬い……",
+    "source_audio": "reference_audio/高松燈(tomori)/これは、涙の形……？つるつるで、硬い…….mp3"
+  },
+  {
+    "id": 82,
+    "audio_file": "82.mp3",
+    "text_file": "82.txt",
+    "text": "これはシロナガスクジラと、ナガスクジラ！大きいサイズだから……！",
+    "source_audio": "reference_audio/高松燈(tomori)/これはシロナガスクジラと、ナガスクジラ！大きいサイズだから……！.mp3"
+  },
+  {
+    "id": 83,
+    "audio_file": "83.mp3",
+    "text_file": "83.txt",
+    "text": "じゃあ……私も同じので……フィギュアは、あげるね",
+    "source_audio": "reference_audio/高松燈(tomori)/じゃあ……私も同じので……フィギュアは、あげるね.mp3"
+  },
+  {
+    "id": 84,
+    "audio_file": "84.mp3",
+    "text_file": "84.txt",
+    "text": "すごく仲良しでもなくて……喧嘩もいっぱいして、苦しくて……傷つけたり、ちゃんと言えなかったり……",
+    "source_audio": "reference_audio/高松燈(tomori)/すごく仲良しでもなくて……喧嘩もいっぱいして、苦しくて……傷つけたり、ちゃんと言えなかったり…….mp3"
+  },
+  {
+    "id": 85,
+    "audio_file": "85.mp3",
+    "text_file": "85.txt",
+    "text": "ぜんぶなくなってしまった。なにもかも、なにもかも",
+    "source_audio": "reference_audio/高松燈(tomori)/ぜんぶなくなってしまった。なにもかも、なにもかも.mp3"
+  },
+  {
+    "id": 86,
+    "audio_file": "86.mp3",
+    "text_file": "86.txt",
+    "text": "そう、なんだ……ありがとう。立希ちゃん、すごいね",
+    "source_audio": "reference_audio/高松燈(tomori)/そう、なんだ……ありがとう。立希ちゃん、すごいね.mp3"
+  },
+  {
+    "id": 87,
+    "audio_file": "87.mp3",
+    "text_file": "87.txt",
+    "text": "そう、なんだ……じゃあ、いただきます",
+    "source_audio": "reference_audio/高松燈(tomori)/そう、なんだ……じゃあ、いただきます.mp3"
+  },
+  {
+    "id": 88,
+    "audio_file": "88.mp3",
+    "text_file": "88.txt",
+    "text": "そうしようって……そうしたいって、決めたから……！",
+    "source_audio": "reference_audio/高松燈(tomori)/そうしようって……そうしたいって、決めたから……！.mp3"
+  },
+  {
+    "id": 89,
+    "audio_file": "89.mp3",
+    "text_file": "89.txt",
+    "text": "そうだね……でも、みんな楽しそうだった",
+    "source_audio": "reference_audio/高松燈(tomori)/そうだね……でも、みんな楽しそうだった.mp3"
+  },
+  {
+    "id": 90,
+    "audio_file": "90.mp3",
+    "text_file": "90.txt",
+    "text": "そっか……みんな、迷子なんだ……",
+    "source_audio": "reference_audio/高松燈(tomori)/そっか……みんな、迷子なんだ…….mp3"
+  },
+  {
+    "id": 91,
+    "audio_file": "91.mp3",
+    "text_file": "91.txt",
+    "text": "そっか……私も、慣れてなかったけど……その、できてよかった……",
+    "source_audio": "reference_audio/高松燈(tomori)/そっか……私も、慣れてなかったけど……その、できてよかった…….mp3"
+  },
+  {
+    "id": 92,
+    "audio_file": "92.mp3",
+    "text_file": "92.txt",
+    "text": "そっか。……みんな、何買ってくるかな？",
+    "source_audio": "reference_audio/高松燈(tomori)/そっか。……みんな、何買ってくるかな？.mp3"
+  },
+  {
+    "id": 93,
+    "audio_file": "93.mp3",
+    "text_file": "93.txt",
+    "text": "その……大きいフェスが初めてなのも、あるけど……",
+    "source_audio": "reference_audio/高松燈(tomori)/その……大きいフェスが初めてなのも、あるけど…….mp3"
+  },
+  {
+    "id": 94,
+    "audio_file": "94.mp3",
+    "text_file": "94.txt",
+    "text": "その、私からも……プレゼント、あげたくて……！",
+    "source_audio": "reference_audio/高松燈(tomori)/その、私からも……プレゼント、あげたくて……！.mp3"
+  },
+  {
+    "id": 95,
+    "audio_file": "95.mp3",
+    "text_file": "95.txt",
+    "text": "その中には、雨にいやな思い出があって、雨が嫌いなそよちゃんもいて",
+    "source_audio": "reference_audio/高松燈(tomori)/その中には、雨にいやな思い出があって、雨が嫌いなそよちゃんもいて.mp3"
+  },
+  {
+    "id": 96,
+    "audio_file": "96.mp3",
+    "text_file": "96.txt",
+    "text": "そよちゃん……今日も一緒にライブしてくれて、ありがとう",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃん……今日も一緒にライブしてくれて、ありがとう.mp3"
+  },
+  {
+    "id": 97,
+    "audio_file": "97.mp3",
+    "text_file": "97.txt",
+    "text": "そよちゃん、上手だったから……あんなふうにトランプできたらって……",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃん、上手だったから……あんなふうにトランプできたらって…….mp3"
+  },
+  {
+    "id": 98,
+    "audio_file": "98.mp3",
+    "text_file": "98.txt",
+    "text": "そよちゃんが、『練習しっかりしないと、立希ちゃん絶対来てくれないよ』って……だから、あのちゃん頑張ってた……",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんが、『練習しっかりしないと、立希ちゃん絶対来てくれないよ』って……だから、あのちゃん頑張ってた…….mp3"
+  },
+  {
+    "id": 99,
+    "audio_file": "99.mp3",
+    "text_file": "99.txt",
+    "text": "そよちゃんだけじゃなくて、MyGO!!!!!のみんなとも、共感できるところ……あるんじゃないかって……",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんだけじゃなくて、MyGO!!!!!のみんなとも、共感できるところ……あるんじゃないかって…….mp3"
+  },
+  {
+    "id": 100,
+    "audio_file": "100.mp3",
+    "text_file": "100.txt",
+    "text": "そよちゃんに気持ち、伝えたみたいに……祥ちゃんにも、ちゃんと……",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんに気持ち、伝えたみたいに……祥ちゃんにも、ちゃんと…….mp3"
+  },
+  {
+    "id": 101,
+    "audio_file": "101.mp3",
+    "text_file": "101.txt",
+    "text": "そよちゃんは、パフェのレシピ考えてくれて……楽奈ちゃんは、いっぱい食べてくれた……",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんは、パフェのレシピ考えてくれて……楽奈ちゃんは、いっぱい食べてくれた…….mp3"
+  },
+  {
+    "id": 102,
+    "audio_file": "102.mp3",
+    "text_file": "102.txt",
+    "text": "そよちゃんは、私にとっては、すごく人間で。そよちゃんは、いろんなそよちゃんがいて",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんは、私にとっては、すごく人間で。そよちゃんは、いろんなそよちゃんがいて.mp3"
+  },
+  {
+    "id": 103,
+    "audio_file": "103.mp3",
+    "text_file": "103.txt",
+    "text": "そよちゃんはさっき、きれいな色が好きって言ってたけど",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんはさっき、きれいな色が好きって言ってたけど.mp3"
+  },
+  {
+    "id": 104,
+    "audio_file": "104.mp3",
+    "text_file": "104.txt",
+    "text": "そよちゃんも雨が好きじゃないって、知れて……その、うれしい",
+    "source_audio": "reference_audio/高松燈(tomori)/そよちゃんも雨が好きじゃないって、知れて……その、うれしい.mp3"
+  },
+  {
+    "id": 105,
+    "audio_file": "105.mp3",
+    "text_file": "105.txt",
+    "text": "それ、見つけた時に立希ちゃんのこと思い出して……だから",
+    "source_audio": "reference_audio/高松燈(tomori)/それ、見つけた時に立希ちゃんのこと思い出して……だから.mp3"
+  },
+  {
+    "id": 106,
+    "audio_file": "106.mp3",
+    "text_file": "106.txt",
+    "text": "それから、練習には行けなくなった。どんな顔でみんなに会えばいいのかわからなくて",
+    "source_audio": "reference_audio/高松燈(tomori)/それから、練習には行けなくなった。どんな顔でみんなに会えばいいのかわからなくて.mp3"
+  },
+  {
+    "id": 107,
+    "audio_file": "107.mp3",
+    "text_file": "107.txt",
+    "text": "それからこれがブリティッシュショートヘア、アメリカンショートヘア、エキゾチックショートヘアで……！",
+    "source_audio": "reference_audio/高松燈(tomori)/それからこれがブリティッシュショートヘア、アメリカンショートヘア、エキゾチックショートヘアで……！.mp3"
+  },
+  {
+    "id": 108,
+    "audio_file": "108.mp3",
+    "text_file": "108.txt",
+    "text": "それでも一緒に歌ってたから……なんだかすごく……嬉しくて……",
+    "source_audio": "reference_audio/高松燈(tomori)/それでも一緒に歌ってたから……なんだかすごく……嬉しくて…….mp3"
+  },
+  {
+    "id": 109,
+    "audio_file": "109.mp3",
+    "text_file": "109.txt",
+    "text": "だから、みんなみたいに世界からズレないように",
+    "source_audio": "reference_audio/高松燈(tomori)/だから、みんなみたいに世界からズレないように.mp3"
+  },
+  {
+    "id": 110,
+    "audio_file": "110.mp3",
+    "text_file": "110.txt",
+    "text": "だからいつも、内容を考えてくる、んだけど……",
+    "source_audio": "reference_audio/高松燈(tomori)/だからいつも、内容を考えてくる、んだけど…….mp3"
+  },
+  {
+    "id": 111,
+    "audio_file": "111.mp3",
+    "text_file": "111.txt",
+    "text": "だって……そよちゃんとも、一生バンドやるって約束したから",
+    "source_audio": "reference_audio/高松燈(tomori)/だって……そよちゃんとも、一生バンドやるって約束したから.mp3"
+  },
+  {
+    "id": 112,
+    "audio_file": "112.mp3",
+    "text_file": "112.txt",
+    "text": "ちゃんと見てない……けど、ジュースだと思う",
+    "source_audio": "reference_audio/高松燈(tomori)/ちゃんと見てない……けど、ジュースだと思う.mp3"
+  },
+  {
+    "id": 113,
+    "audio_file": "113.mp3",
+    "text_file": "113.txt",
+    "text": "ちょっと、早く着いて。みんなを待ってるところ……です",
+    "source_audio": "reference_audio/高松燈(tomori)/ちょっと、早く着いて。みんなを待ってるところ……です.mp3"
+  },
+  {
+    "id": 114,
+    "audio_file": "114.mp3",
+    "text_file": "114.txt",
+    "text": "つらくて、つらくて、もうこんな思いはしたくない……バンドなんてもう嫌だって……思ってた……",
+    "source_audio": "reference_audio/高松燈(tomori)/つらくて、つらくて、もうこんな思いはしたくない……バンドなんてもう嫌だって……思ってた…….mp3"
+  },
+  {
+    "id": 115,
+    "audio_file": "115.mp3",
+    "text_file": "115.txt",
+    "text": "できること、少しずつやってみる。一歩ずつでも",
+    "source_audio": "reference_audio/高松燈(tomori)/できること、少しずつやってみる。一歩ずつでも.mp3"
+  },
+  {
+    "id": 116,
+    "audio_file": "116.mp3",
+    "text_file": "116.txt",
+    "text": "でも……あのちゃん、何だかいつも楽しそう",
+    "source_audio": "reference_audio/高松燈(tomori)/でも……あのちゃん、何だかいつも楽しそう.mp3"
+  },
+  {
+    "id": 117,
+    "audio_file": "117.mp3",
+    "text_file": "117.txt",
+    "text": "でも……まだ、名前もない、迷子のバンドだけど……迷子のままでも進みたい",
+    "source_audio": "reference_audio/高松燈(tomori)/でも……まだ、名前もない、迷子のバンドだけど……迷子のままでも進みたい.mp3"
+  },
+  {
+    "id": 118,
+    "audio_file": "118.mp3",
+    "text_file": "118.txt",
+    "text": "でも、あのちゃんが励ましてくれて……立希ちゃんも……すごく、褒めてくれて",
+    "source_audio": "reference_audio/高松燈(tomori)/でも、あのちゃんが励ましてくれて……立希ちゃんも……すごく、褒めてくれて.mp3"
+  },
+  {
+    "id": 119,
+    "audio_file": "119.mp3",
+    "text_file": "119.txt",
+    "text": "でも、またみんなバラバラで……このままじゃ、バンド……",
+    "source_audio": "reference_audio/高松燈(tomori)/でも、またみんなバラバラで……このままじゃ、バンド…….mp3"
+  },
+  {
+    "id": 120,
+    "audio_file": "120.mp3",
+    "text_file": "120.txt",
+    "text": "でも、コンビニとか、文房具屋さんとか……いろんなところに売ってる",
+    "source_audio": "reference_audio/高松燈(tomori)/でも、コンビニとか、文房具屋さんとか……いろんなところに売ってる.mp3"
+  },
+  {
+    "id": 121,
+    "audio_file": "121.mp3",
+    "text_file": "121.txt",
+    "text": "でもこうしたほうが、誰かにあげる時も見つけやすいし……",
+    "source_audio": "reference_audio/高松燈(tomori)/でもこうしたほうが、誰かにあげる時も見つけやすいし…….mp3"
+  },
+  {
+    "id": 122,
+    "audio_file": "122.mp3",
+    "text_file": "122.txt",
+    "text": "でもそのドキドキは、嫌な感じじゃなくて。ちゃんと、歌えました……",
+    "source_audio": "reference_audio/高松燈(tomori)/でもそのドキドキは、嫌な感じじゃなくて。ちゃんと、歌えました…….mp3"
+  },
+  {
+    "id": 123,
+    "audio_file": "123.mp3",
+    "text_file": "123.txt",
+    "text": "でも私は、そうなれないから、どうしようって……",
+    "source_audio": "reference_audio/高松燈(tomori)/でも私は、そうなれないから、どうしようって…….mp3"
+  },
+  {
+    "id": 124,
+    "audio_file": "124.mp3",
+    "text_file": "124.txt",
+    "text": "どうかな……入り口にあった機械はすごかったけど……",
+    "source_audio": "reference_audio/高松燈(tomori)/どうかな……入り口にあった機械はすごかったけど…….mp3"
+  },
+  {
+    "id": 125,
+    "audio_file": "125.mp3",
+    "text_file": "125.txt",
+    "text": "どうすれば、できるか……とか。どういうのが、そうなんだろう……とか",
+    "source_audio": "reference_audio/高松燈(tomori)/どうすれば、できるか……とか。どういうのが、そうなんだろう……とか.mp3"
+  },
+  {
+    "id": 126,
+    "audio_file": "126.mp3",
+    "text_file": "126.txt",
+    "text": "どのそよちゃんもきっと、透き通ったきれいな色してる。だから、混ざり合っても濁ったり、しないと思う",
+    "source_audio": "reference_audio/高松燈(tomori)/どのそよちゃんもきっと、透き通ったきれいな色してる。だから、混ざり合っても濁ったり、しないと思う.mp3"
+  },
+  {
+    "id": 127,
+    "audio_file": "127.mp3",
+    "text_file": "127.txt",
+    "text": "なにも言わなかったから。また――人間になれなかった……",
+    "source_audio": "reference_audio/高松燈(tomori)/なにも言わなかったから。また――人間になれなかった…….mp3"
+  },
+  {
+    "id": 128,
+    "audio_file": "128.mp3",
+    "text_file": "128.txt",
+    "text": "は、はい……あった方が……あの、部室だなって……",
+    "source_audio": "reference_audio/高松燈(tomori)/は、はい……あった方が……あの、部室だなって…….mp3"
+  },
+  {
+    "id": 129,
+    "audio_file": "129.mp3",
+    "text_file": "129.txt",
+    "text": "はい……けど、その時の楽奈ちゃんのギターの音が気になって……次の練習の日、あのちゃんと一緒に楽奈ちゃんのこと探しに行って……",
+    "source_audio": "reference_audio/高松燈(tomori)/はい……けど、その時の楽奈ちゃんのギターの音が気になって……次の練習の日、あのちゃんと一緒に楽奈ちゃんのこと探しに行って…….mp3"
+  },
+  {
+    "id": 130,
+    "audio_file": "130.mp3",
+    "text_file": "130.txt",
+    "text": "はい……でも、そよちゃんが紅茶をくれて……それが温かかったから",
+    "source_audio": "reference_audio/高松燈(tomori)/はい……でも、そよちゃんが紅茶をくれて……それが温かかったから.mp3"
+  },
+  {
+    "id": 131,
+    "audio_file": "131.mp3",
+    "text_file": "131.txt",
+    "text": "へ、変なこと言ってすみません。なんでもないです……",
+    "source_audio": "reference_audio/高松燈(tomori)/へ、変なこと言ってすみません。なんでもないです…….mp3"
+  },
+  {
+    "id": 132,
+    "audio_file": "132.mp3",
+    "text_file": "132.txt",
+    "text": "ほんとだ……フィギュア……！えっと、これにする？",
+    "source_audio": "reference_audio/高松燈(tomori)/ほんとだ……フィギュア……！えっと、これにする？.mp3"
+  },
+  {
+    "id": 133,
+    "audio_file": "133.mp3",
+    "text_file": "133.txt",
+    "text": "また、何か間違ってるかもしれない。全部間違ってるかもしれない",
+    "source_audio": "reference_audio/高松燈(tomori)/また、何か間違ってるかもしれない。全部間違ってるかもしれない.mp3"
+  },
+  {
+    "id": 134,
+    "audio_file": "134.mp3",
+    "text_file": "134.txt",
+    "text": "またダメになった。ぜんぶ、ぜんぶ",
+    "source_audio": "reference_audio/高松燈(tomori)/またダメになった。ぜんぶ、ぜんぶ.mp3"
+  },
+  {
+    "id": 135,
+    "audio_file": "135.mp3",
+    "text_file": "135.txt",
+    "text": "みんないなくて、曲もないけど、これは歌です",
+    "source_audio": "reference_audio/高松燈(tomori)/みんないなくて、曲もないけど、これは歌です.mp3"
+  },
+  {
+    "id": 136,
+    "audio_file": "136.mp3",
+    "text_file": "136.txt",
+    "text": "みんなが、いるなら絆創膏が、あるなら……",
+    "source_audio": "reference_audio/高松燈(tomori)/みんなが、いるなら絆創膏が、あるなら…….mp3"
+  },
+  {
+    "id": 137,
+    "audio_file": "137.mp3",
+    "text_file": "137.txt",
+    "text": "みんなすごく、優しくて、かっこよくて……大切な人たちです",
+    "source_audio": "reference_audio/高松燈(tomori)/みんなすごく、優しくて、かっこよくて……大切な人たちです.mp3"
+  },
+  {
+    "id": 138,
+    "audio_file": "138.mp3",
+    "text_file": "138.txt",
+    "text": "みんなみたいに、大事なものがない。みんなみたいに、涙するほど大事なものがほしい",
+    "source_audio": "reference_audio/高松燈(tomori)/みんなみたいに、大事なものがない。みんなみたいに、涙するほど大事なものがほしい.mp3"
+  },
+  {
+    "id": 139,
+    "audio_file": "139.mp3",
+    "text_file": "139.txt",
+    "text": "みんなみたいに友達できたけどみんなといるのに独りみたいな",
+    "source_audio": "reference_audio/高松燈(tomori)/みんなみたいに友達できたけどみんなといるのに独りみたいな.mp3"
+  },
+  {
+    "id": 140,
+    "audio_file": "140.mp3",
+    "text_file": "140.txt",
+    "text": "みんなみたいに生きたいのに人間になりたい",
+    "source_audio": "reference_audio/高松燈(tomori)/みんなみたいに生きたいのに人間になりたい.mp3"
+  },
+  {
+    "id": 141,
+    "audio_file": "141.mp3",
+    "text_file": "141.txt",
+    "text": "もっと、もっと……そういう部分を探していけたら、うれしいです",
+    "source_audio": "reference_audio/高松燈(tomori)/もっと、もっと……そういう部分を探していけたら、うれしいです.mp3"
+  },
+  {
+    "id": 142,
+    "audio_file": "142.mp3",
+    "text_file": "142.txt",
+    "text": "もっとずっと、小さい頃からいろんなことが、うまくできなくて――",
+    "source_audio": "reference_audio/高松燈(tomori)/もっとずっと、小さい頃からいろんなことが、うまくできなくて――.mp3"
+  },
+  {
+    "id": 143,
+    "audio_file": "143.mp3",
+    "text_file": "143.txt",
+    "text": "やっぱりクライシックは、私がダメにしたんだと思う",
+    "source_audio": "reference_audio/高松燈(tomori)/やっぱりクライシックは、私がダメにしたんだと思う.mp3"
+  },
+  {
+    "id": 144,
+    "audio_file": "144.mp3",
+    "text_file": "144.txt",
+    "text": "やらなければよかった。なにもかも、なにもかも",
+    "source_audio": "reference_audio/高松燈(tomori)/やらなければよかった。なにもかも、なにもかも.mp3"
+  },
+  {
+    "id": 145,
+    "audio_file": "145.mp3",
+    "text_file": "145.txt",
+    "text": "よかった……改めて、お誕生日おめでとう、立希ちゃん",
+    "source_audio": "reference_audio/高松燈(tomori)/よかった……改めて、お誕生日おめでとう、立希ちゃん.mp3"
+  },
+  {
+    "id": 146,
+    "audio_file": "146.mp3",
+    "text_file": "146.txt",
+    "text": "わかってる……でも傷つけたこと、ちゃんと謝れてないから",
+    "source_audio": "reference_audio/高松燈(tomori)/わかってる……でも傷つけたこと、ちゃんと謝れてないから.mp3"
+  },
+  {
+    "id": 147,
+    "audio_file": "147.mp3",
+    "text_file": "147.txt",
+    "text": "ウォーター……プチプラで、トーンアップ……",
+    "source_audio": "reference_audio/高松燈(tomori)/ウォーター……プチプラで、トーンアップ…….mp3"
+  },
+  {
+    "id": 148,
+    "audio_file": "148.mp3",
+    "text_file": "148.txt",
+    "text": "クライシックです。『春日影』やります",
+    "source_audio": "reference_audio/高松燈(tomori)/クライシックです。『春日影』やります.mp3"
+  },
+  {
+    "id": 149,
+    "audio_file": "149.mp3",
+    "text_file": "149.txt",
+    "text": "ステージからは、すごく、遠くのほうまで見えて……また少しドキドキしたけど",
+    "source_audio": "reference_audio/高松燈(tomori)/ステージからは、すごく、遠くのほうまで見えて……また少しドキドキしたけど.mp3"
+  },
+  {
+    "id": 150,
+    "audio_file": "150.mp3",
+    "text_file": "150.txt",
+    "text": "タグ……つけるなら、迷子かなって",
+    "source_audio": "reference_audio/高松燈(tomori)/タグ……つけるなら、迷子かなって.mp3"
+  },
+  {
+    "id": 151,
+    "audio_file": "151.mp3",
+    "text_file": "151.txt",
+    "text": "ナンヨウマンタ、マンボウ、リュウグウノツカイ、ジンベイザメ……あっ！",
+    "source_audio": "reference_audio/高松燈(tomori)/ナンヨウマンタ、マンボウ、リュウグウノツカイ、ジンベイザメ……あっ！.mp3"
+  },
+  {
+    "id": 152,
+    "audio_file": "152.mp3",
+    "text_file": "152.txt",
+    "text": "バンド……やっちゃいけなかったのかな……",
+    "source_audio": "reference_audio/高松燈(tomori)/バンド……やっちゃいけなかったのかな…….mp3"
+  },
+  {
+    "id": 153,
+    "audio_file": "153.mp3",
+    "text_file": "153.txt",
+    "text": "バンド、誘ってくれて、ありがとう……でも、ごめんなさい……",
+    "source_audio": "reference_audio/高松燈(tomori)/バンド、誘ってくれて、ありがとう……でも、ごめんなさい…….mp3"
+  },
+  {
+    "id": 154,
+    "audio_file": "154.mp3",
+    "text_file": "154.txt",
+    "text": "ハシボソガラスの尾羽……ムクドリとキジバトの風切羽もどこかに……",
+    "source_audio": "reference_audio/高松燈(tomori)/ハシボソガラスの尾羽……ムクドリとキジバトの風切羽もどこかに…….mp3"
+  },
+  {
+    "id": 155,
+    "audio_file": "155.mp3",
+    "text_file": "155.txt",
+    "text": "ポーカーフェイス……って、すごく、難しい……",
+    "source_audio": "reference_audio/高松燈(tomori)/ポーカーフェイス……って、すごく、難しい…….mp3"
+  },
+  {
+    "id": 156,
+    "audio_file": "156.mp3",
+    "text_file": "156.txt",
+    "text": "ライブって、一瞬で……でも、あの時の気持ちや、眩しさは、確かにある",
+    "source_audio": "reference_audio/高松燈(tomori)/ライブって、一瞬で……でも、あの時の気持ちや、眩しさは、確かにある.mp3"
+  },
+  {
+    "id": 157,
+    "audio_file": "157.mp3",
+    "text_file": "157.txt",
+    "text": "三毛、ぶち、黒猫、白猫……こっちはペルシャ、アビシニアン、マンチカン……",
+    "source_audio": "reference_audio/高松燈(tomori)/三毛、ぶち、黒猫、白猫……こっちはペルシャ、アビシニアン、マンチカン…….mp3"
+  },
+  {
+    "id": 158,
+    "audio_file": "158.mp3",
+    "text_file": "158.txt",
+    "text": "上手にババ抜きするコツ、教えてほしくて",
+    "source_audio": "reference_audio/高松燈(tomori)/上手にババ抜きするコツ、教えてほしくて.mp3"
+  },
+  {
+    "id": 159,
+    "audio_file": "159.mp3",
+    "text_file": "159.txt",
+    "text": "今日、いろんなそよちゃんに出会えた。お母さんが大切なそよちゃん、トランプが得意なそよちゃん。……雨の日が嫌いなそよちゃん",
+    "source_audio": "reference_audio/高松燈(tomori)/今日、いろんなそよちゃんに出会えた。お母さんが大切なそよちゃん、トランプが得意なそよちゃん。……雨の日が嫌いなそよちゃん.mp3"
+  },
+  {
+    "id": 160,
+    "audio_file": "160.mp3",
+    "text_file": "160.txt",
+    "text": "今日は……楽奈ちゃんが、来てくれました。……それから、そよちゃんとお喋り、しました",
+    "source_audio": "reference_audio/高松燈(tomori)/今日は……楽奈ちゃんが、来てくれました。……それから、そよちゃんとお喋り、しました.mp3"
+  },
+  {
+    "id": 161,
+    "audio_file": "161.mp3",
+    "text_file": "161.txt",
+    "text": "今日も、ずっと、怖かったけど、がんばれって……言ってくれた気がして",
+    "source_audio": "reference_audio/高松燈(tomori)/今日も、ずっと、怖かったけど、がんばれって……言ってくれた気がして.mp3"
+  },
+  {
+    "id": 162,
+    "audio_file": "162.mp3",
+    "text_file": "162.txt",
+    "text": "他にも、葉っぱとか、羽とか……いろいろ",
+    "source_audio": "reference_audio/高松燈(tomori)/他にも、葉っぱとか、羽とか……いろいろ.mp3"
+  },
+  {
+    "id": 163,
+    "audio_file": "163.mp3",
+    "text_file": "163.txt",
+    "text": "仲良しじゃないし、色々、間違えたりもするけど。でも今は、一緒にいます",
+    "source_audio": "reference_audio/高松燈(tomori)/仲良しじゃないし、色々、間違えたりもするけど。でも今は、一緒にいます.mp3"
+  },
+  {
+    "id": 164,
+    "audio_file": "164.mp3",
+    "text_file": "164.txt",
+    "text": "伝えたいこと……うまく言えないから……全部、書いてきた",
+    "source_audio": "reference_audio/高松燈(tomori)/伝えたいこと……うまく言えないから……全部、書いてきた.mp3"
+  },
+  {
+    "id": 165,
+    "audio_file": "165.mp3",
+    "text_file": "165.txt",
+    "text": "優しいそよちゃん、怒ってるそよちゃん、ババ抜きが上手なそよちゃん、苦手なことがあるそよちゃん……いろんなところがあるから、人間だなって",
+    "source_audio": "reference_audio/高松燈(tomori)/優しいそよちゃん、怒ってるそよちゃん、ババ抜きが上手なそよちゃん、苦手なことがあるそよちゃん……いろんなところがあるから、人間だなって.mp3"
+  },
+  {
+    "id": 166,
+    "audio_file": "166.mp3",
+    "text_file": "166.txt",
+    "text": "先輩たち、すごく眩しくて……緊張とか、全然してないみたいで",
+    "source_audio": "reference_audio/高松燈(tomori)/先輩たち、すごく眩しくて……緊張とか、全然してないみたいで.mp3"
+  },
+  {
+    "id": 167,
+    "audio_file": "167.mp3",
+    "text_file": "167.txt",
+    "text": "凛々子さん…こんにちは……えと、これから、練習で",
+    "source_audio": "reference_audio/高松燈(tomori)/凛々子さん…こんにちは……えと、これから、練習で.mp3"
+  },
+  {
+    "id": 168,
+    "audio_file": "168.mp3",
+    "text_file": "168.txt",
+    "text": "前のバンドから一緒で、バンドのこと、ずっと大事に思ってくれて……",
+    "source_audio": "reference_audio/高松燈(tomori)/前のバンドから一緒で、バンドのこと、ずっと大事に思ってくれて…….mp3"
+  },
+  {
+    "id": 169,
+    "audio_file": "169.mp3",
+    "text_file": "169.txt",
+    "text": "前のライブの時……お客さんが……『ボーカル必死すぎ』って",
+    "source_audio": "reference_audio/高松燈(tomori)/前のライブの時……お客さんが……『ボーカル必死すぎ』って.mp3"
+  },
+  {
+    "id": 170,
+    "audio_file": "170.mp3",
+    "text_file": "170.txt",
+    "text": "前の部長さんが好きだったみたい。ノートにもたくさん書いてあった",
+    "source_audio": "reference_audio/高松燈(tomori)/前の部長さんが好きだったみたい。ノートにもたくさん書いてあった.mp3"
+  },
+  {
+    "id": 171,
+    "audio_file": "171.mp3",
+    "text_file": "171.txt",
+    "text": "千早さんも……入部する？天文部、私しかいなくて……",
+    "source_audio": "reference_audio/高松燈(tomori)/千早さんも……入部する？天文部、私しかいなくて…….mp3"
+  },
+  {
+    "id": 172,
+    "audio_file": "172.mp3",
+    "text_file": "172.txt",
+    "text": "卒業するのが寂しいってもうここに来なくなることが悲しいって",
+    "source_audio": "reference_audio/高松燈(tomori)/卒業するのが寂しいってもうここに来なくなることが悲しいって.mp3"
+  },
+  {
+    "id": 173,
+    "audio_file": "173.mp3",
+    "text_file": "173.txt",
+    "text": "卒業するのが寂しいってもうここに来なくなることが悲しいって。",
+    "source_audio": "reference_audio/高松燈(tomori)/卒業するのが寂しいってもうここに来なくなることが悲しいって。.mp3"
+  },
+  {
+    "id": 174,
+    "audio_file": "174.mp3",
+    "text_file": "174.txt",
+    "text": "同じ気持ちだったことが、なんだか……嬉しくて",
+    "source_audio": "reference_audio/高松燈(tomori)/同じ気持ちだったことが、なんだか……嬉しくて.mp3"
+  },
+  {
+    "id": 175,
+    "audio_file": "175.mp3",
+    "text_file": "175.txt",
+    "text": "大切な人たちと一緒に……迷いながら、進んでます",
+    "source_audio": "reference_audio/高松燈(tomori)/大切な人たちと一緒に……迷いながら、進んでます.mp3"
+  },
+  {
+    "id": 176,
+    "audio_file": "176.mp3",
+    "text_file": "176.txt",
+    "text": "忘れてた……みんなに伝わるまでライブするつもりだったから……",
+    "source_audio": "reference_audio/高松燈(tomori)/忘れてた……みんなに伝わるまでライブするつもりだったから…….mp3"
+  },
+  {
+    "id": 177,
+    "audio_file": "177.mp3",
+    "text_file": "177.txt",
+    "text": "愛音ちゃんは、必死でもがいてて……そよちゃんも、私も、迷子だから……",
+    "source_audio": "reference_audio/高松燈(tomori)/愛音ちゃんは、必死でもがいてて……そよちゃんも、私も、迷子だから…….mp3"
+  },
+  {
+    "id": 178,
+    "audio_file": "178.mp3",
+    "text_file": "178.txt",
+    "text": "戻れると思わなかった……愛音ちゃんのおかげで、またバンドができるから……",
+    "source_audio": "reference_audio/高松燈(tomori)/戻れると思わなかった……愛音ちゃんのおかげで、またバンドができるから…….mp3"
+  },
+  {
+    "id": 179,
+    "audio_file": "179.mp3",
+    "text_file": "179.txt",
+    "text": "振り返ったら、そよちゃんと立希ちゃんが普段通り一緒にいてくれて",
+    "source_audio": "reference_audio/高松燈(tomori)/振り返ったら、そよちゃんと立希ちゃんが普段通り一緒にいてくれて.mp3"
+  },
+  {
+    "id": 180,
+    "audio_file": "180.mp3",
+    "text_file": "180.txt",
+    "text": "新しい模様の見つけたから。買ったのを、整理しようと思って……",
+    "source_audio": "reference_audio/高松燈(tomori)/新しい模様の見つけたから。買ったのを、整理しようと思って…….mp3"
+  },
+  {
+    "id": 181,
+    "audio_file": "181.mp3",
+    "text_file": "181.txt",
+    "text": "明日……かは、わからないけど。次のライブ、私も楽しみ……！",
+    "source_audio": "reference_audio/高松燈(tomori)/明日……かは、わからないけど。次のライブ、私も楽しみ……！.mp3"
+  },
+  {
+    "id": 182,
+    "audio_file": "182.mp3",
+    "text_file": "182.txt",
+    "text": "星を見るの好きだから。あ、星座の本、今持ってる",
+    "source_audio": "reference_audio/高松燈(tomori)/星を見るの好きだから。あ、星座の本、今持ってる.mp3"
+  },
+  {
+    "id": 183,
+    "audio_file": "183.mp3",
+    "text_file": "183.txt",
+    "text": "楽しかった……！でも、ライブ中のこと、あんまり覚えてない……",
+    "source_audio": "reference_audio/高松燈(tomori)/楽しかった……！でも、ライブ中のこと、あんまり覚えてない…….mp3"
+  },
+  {
+    "id": 184,
+    "audio_file": "184.mp3",
+    "text_file": "184.txt",
+    "text": "楽奈ちゃんの、大事にしてたもの。私も……知りたい",
+    "source_audio": "reference_audio/高松燈(tomori)/楽奈ちゃんの、大事にしてたもの。私も……知りたい.mp3"
+  },
+  {
+    "id": 185,
+    "audio_file": "185.mp3",
+    "text_file": "185.txt",
+    "text": "楽奈ちゃんはやっぱり、抹茶味かな？あ、あのちゃんは最近、ミルクティーにハマってるって言ってた",
+    "source_audio": "reference_audio/高松燈(tomori)/楽奈ちゃんはやっぱり、抹茶味かな？あ、あのちゃんは最近、ミルクティーにハマってるって言ってた.mp3"
+  },
+  {
+    "id": 186,
+    "audio_file": "186.mp3",
+    "text_file": "186.txt",
+    "text": "楽奈ちゃんもギターです。楽奈ちゃんは、まだよくわからなくて……",
+    "source_audio": "reference_audio/高松燈(tomori)/楽奈ちゃんもギターです。楽奈ちゃんは、まだよくわからなくて…….mp3"
+  },
+  {
+    "id": 187,
+    "audio_file": "187.mp3",
+    "text_file": "187.txt",
+    "text": "気をつけないとダメだよって……でも、話してること、難しくて",
+    "source_audio": "reference_audio/高松燈(tomori)/気をつけないとダメだよって……でも、話してること、難しくて.mp3"
+  },
+  {
+    "id": 188,
+    "audio_file": "188.mp3",
+    "text_file": "188.txt",
+    "text": "祥ちゃんに伝えたいこと……全部伝えられてないから。だから……",
+    "source_audio": "reference_audio/高松燈(tomori)/祥ちゃんに伝えたいこと……全部伝えられてないから。だから…….mp3"
+  },
+  {
+    "id": 189,
+    "audio_file": "189.mp3",
+    "text_file": "189.txt",
+    "text": "祥ちゃんも、会いに行ったけど、話してくれなかった……",
+    "source_audio": "reference_audio/高松燈(tomori)/祥ちゃんも、会いに行ったけど、話してくれなかった…….mp3"
+  },
+  {
+    "id": 190,
+    "audio_file": "190.mp3",
+    "text_file": "190.txt",
+    "text": "私……わからなくて。……バンドって、何をするの？",
+    "source_audio": "reference_audio/高松燈(tomori)/私……わからなくて。……バンドって、何をするの？.mp3"
+  },
+  {
+    "id": 191,
+    "audio_file": "191.mp3",
+    "text_file": "191.txt",
+    "text": "私、ちゃんと歌えた？夢中すぎて、覚えてない……",
+    "source_audio": "reference_audio/高松燈(tomori)/私、ちゃんと歌えた？夢中すぎて、覚えてない…….mp3"
+  },
+  {
+    "id": 192,
+    "audio_file": "192.mp3",
+    "text_file": "192.txt",
+    "text": "私、傷つくのが、怖くて、一生バンド……やりたかった。だけど……",
+    "source_audio": "reference_audio/高松燈(tomori)/私、傷つくのが、怖くて、一生バンド……やりたかった。だけど…….mp3"
+  },
+  {
+    "id": 193,
+    "audio_file": "193.mp3",
+    "text_file": "193.txt",
+    "text": "私、絆創膏集めてて……どれがいい？",
+    "source_audio": "reference_audio/高松燈(tomori)/私、絆創膏集めてて……どれがいい？.mp3"
+  },
+  {
+    "id": 194,
+    "audio_file": "194.mp3",
+    "text_file": "194.txt",
+    "text": "私が、ライブ、うまく歌えなかったから……",
+    "source_audio": "reference_audio/高松燈(tomori)/私が、ライブ、うまく歌えなかったから…….mp3"
+  },
+  {
+    "id": 195,
+    "audio_file": "195.mp3",
+    "text_file": "195.txt",
+    "text": "私たちいつか、雨の日……好きになる日が来るかな？",
+    "source_audio": "reference_audio/高松燈(tomori)/私たちいつか、雨の日……好きになる日が来るかな？.mp3"
+  },
+  {
+    "id": 196,
+    "audio_file": "196.mp3",
+    "text_file": "196.txt",
+    "text": "私のことも、引っ張って……バンドができて。進んでも、終わりじゃないんだって……",
+    "source_audio": "reference_audio/高松燈(tomori)/私のことも、引っ張って……バンドができて。進んでも、終わりじゃないんだって…….mp3"
+  },
+  {
+    "id": 197,
+    "audio_file": "197.mp3",
+    "text_file": "197.txt",
+    "text": "私は、まだ……でも、そよちゃんがそう言うなら……",
+    "source_audio": "reference_audio/高松燈(tomori)/私は、まだ……でも、そよちゃんがそう言うなら…….mp3"
+  },
+  {
+    "id": 198,
+    "audio_file": "198.mp3",
+    "text_file": "198.txt",
+    "text": "私は、多分……ちゃんとできたこと、なくて",
+    "source_audio": "reference_audio/高松燈(tomori)/私は、多分……ちゃんとできたこと、なくて.mp3"
+  },
+  {
+    "id": 199,
+    "audio_file": "199.mp3",
+    "text_file": "199.txt",
+    "text": "私も……私も……迷ってても、進みたい……",
+    "source_audio": "reference_audio/高松燈(tomori)/私も……私も……迷ってても、進みたい…….mp3"
+  },
+  {
+    "id": 200,
+    "audio_file": "200.mp3",
+    "text_file": "200.txt",
+    "text": "立希ちゃん……やっぱり私も、楽器やった方がいい……？",
+    "source_audio": "reference_audio/高松燈(tomori)/立希ちゃん……やっぱり私も、楽器やった方がいい……？.mp3"
+  },
+  {
+    "id": 201,
+    "audio_file": "201.mp3",
+    "text_file": "201.txt",
+    "text": "立希ちゃんは、いつも……バンドのこと、考えてくれてる、から……",
+    "source_audio": "reference_audio/高松燈(tomori)/立希ちゃんは、いつも……バンドのこと、考えてくれてる、から…….mp3"
+  },
+  {
+    "id": 202,
+    "audio_file": "202.mp3",
+    "text_file": "202.txt",
+    "text": "立希ちゃんは、飲みもの、取りに行ってくれて。楽奈ちゃんは……わからない、です……",
+    "source_audio": "reference_audio/高松燈(tomori)/立希ちゃんは、飲みもの、取りに行ってくれて。楽奈ちゃんは……わからない、です…….mp3"
+  },
+  {
+    "id": 203,
+    "audio_file": "203.mp3",
+    "text_file": "203.txt",
+    "text": "練習……楽奈ちゃん、最初からいてくれるようになって",
+    "source_audio": "reference_audio/高松燈(tomori)/練習……楽奈ちゃん、最初からいてくれるようになって.mp3"
+  },
+  {
+    "id": 204,
+    "audio_file": "204.mp3",
+    "text_file": "204.txt",
+    "text": "自分だけ何かが欠けてるみたいでズレてることが悲しかった",
+    "source_audio": "reference_audio/高松燈(tomori)/自分だけ何かが欠けてるみたいでズレてることが悲しかった.mp3"
+  },
+  {
+    "id": 205,
+    "audio_file": "205.mp3",
+    "text_file": "205.txt",
+    "text": "自分だけ泣けないのはどうしてだろう。冷たいのかな。何かが欠けているのかな。人間として",
+    "source_audio": "reference_audio/高松燈(tomori)/自分だけ泣けないのはどうしてだろう。冷たいのかな。何かが欠けているのかな。人間として.mp3"
+  },
+  {
+    "id": 206,
+    "audio_file": "206.mp3",
+    "text_file": "206.txt",
+    "text": "自分のなかに、たくさんの自分がいて。重なって、いろんな色になって……それって、人間って感じがして",
+    "source_audio": "reference_audio/高松燈(tomori)/自分のなかに、たくさんの自分がいて。重なって、いろんな色になって……それって、人間って感じがして.mp3"
+  },
+  {
+    "id": 207,
+    "audio_file": "207.mp3",
+    "text_file": "207.txt",
+    "text": "色んなそよちゃんがいて。そういうの、いいなって",
+    "source_audio": "reference_audio/高松燈(tomori)/色んなそよちゃんがいて。そういうの、いいなって.mp3"
+  },
+  {
+    "id": 208,
+    "audio_file": "208.mp3",
+    "text_file": "208.txt",
+    "text": "苦手なこと、がんばろうとしてる立希ちゃん……すごいと思う。だから……がんばって",
+    "source_audio": "reference_audio/高松燈(tomori)/苦手なこと、がんばろうとしてる立希ちゃん……すごいと思う。だから……がんばって.mp3"
+  },
+  {
+    "id": 209,
+    "audio_file": "209.mp3",
+    "text_file": "209.txt",
+    "text": "見た目とか、触った時の感じとか……そういうのが、好きで",
+    "source_audio": "reference_audio/高松燈(tomori)/見た目とか、触った時の感じとか……そういうのが、好きで.mp3"
+  },
+  {
+    "id": 210,
+    "audio_file": "210.mp3",
+    "text_file": "210.txt",
+    "text": "見つけたんですけど……でも、すぐ見失っちゃって……",
+    "source_audio": "reference_audio/高松燈(tomori)/見つけたんですけど……でも、すぐ見失っちゃって…….mp3"
+  },
+  {
+    "id": 211,
+    "audio_file": "211.mp3",
+    "text_file": "211.txt",
+    "text": "誕生日は、11月22日。星座は、さそり座。身長は――",
+    "source_audio": "reference_audio/高松燈(tomori)/誕生日は、11月22日。星座は、さそり座。身長は――.mp3"
+  },
+  {
+    "id": 212,
+    "audio_file": "212.mp3",
+    "text_file": "212.txt",
+    "text": "違う！そよちゃん、バンドやっていこうって……ライブ終わってもって……だから……！",
+    "source_audio": "reference_audio/高松燈(tomori)/違う！そよちゃん、バンドやっていこうって……ライブ終わってもって……だから……！.mp3"
+  },
+  {
+    "id": 213,
+    "audio_file": "213.mp3",
+    "text_file": "213.txt",
+    "text": "集めてるだけだから……たぶん、見つけるのが好き、なんだと思う……",
+    "source_audio": "reference_audio/高松燈(tomori)/集めてるだけだから……たぶん、見つけるのが好き、なんだと思う…….mp3"
+  },
+  {
+    "id": 214,
+    "audio_file": "214.mp3",
+    "text_file": "214.txt",
+    "text": "顔にヒゲがあるでしょ？アデリーペンギン属で、ジェンツーペンギンもそうだよ。ペンギンシリーズの絆創膏は他にもあって――",
+    "source_audio": "reference_audio/高松燈(tomori)/顔にヒゲがあるでしょ？アデリーペンギン属で、ジェンツーペンギンもそうだよ。ペンギンシリーズの絆創膏は他にもあって――.mp3"
+  },
+  {
+    "id": 215,
+    "audio_file": "215.mp3",
+    "text_file": "215.txt",
+    "text": "高松燈、です。よろしくお願いします",
+    "source_audio": "reference_audio/高松燈(tomori)/高松燈、です。よろしくお願いします.mp3"
+  },
+  {
+    "id": 216,
+    "audio_file": "216.mp3",
+    "text_file": "216.txt",
+    "text": "！もっとたくさんあるよ！部室にあるから……待ってて……！",
+    "source_audio": "reference_audio/高松燈(tomori)/！もっとたくさんあるよ！部室にあるから……待ってて……！.mp3"
+  },
+  {
+    "id": 217,
+    "audio_file": "217.mp3",
+    "text_file": "217.txt",
+    "text": "１人でここに立つのは、いつもより、ずっと１人ぼっちで……",
+    "source_audio": "reference_audio/高松燈(tomori)/１人でここに立つのは、いつもより、ずっと１人ぼっちで…….mp3"
+  }
+]

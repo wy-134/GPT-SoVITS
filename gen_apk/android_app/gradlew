@@ -1,0 +1,44 @@
+#!/usr/bin/env sh
+set -eu
+
+APP_DIR="$(cd "$(dirname "$0")" && pwd)"
+WRAPPER_JAR="$APP_DIR/gradle/wrapper/gradle-wrapper.jar"
+
+if [ ! -f "$WRAPPER_JAR" ]; then
+  echo "Missing $WRAPPER_JAR"
+  exit 1
+fi
+
+# Android Gradle Plugin 8.x needs a newer JDK. Many macOS setups still default to Java 8.
+OS_NAME="$(uname -s)"
+
+JAVA_CMD=""
+if [ -n "${JAVA_HOME:-}" ] && [ -x "$JAVA_HOME/bin/java" ]; then
+  JAVA_CMD="$JAVA_HOME/bin/java"
+else
+  JAVA_CMD="java"
+fi
+
+JAVA_VERSION_LINE="$("$JAVA_CMD" -version 2>&1 | head -n 1 || true)"
+JAVA_MAJOR=""
+case "$JAVA_VERSION_LINE" in
+  *\"1.*)
+    # "1.8.0_442" -> 8
+    JAVA_MAJOR="$(printf "%s" "$JAVA_VERSION_LINE" | sed -n 's/.*"1\.\([0-9][0-9]*\)\..*/\1/p')"
+    ;;
+  *\"*)
+    # "17.0.14" -> 17
+    JAVA_MAJOR="$(printf "%s" "$JAVA_VERSION_LINE" | sed -n 's/.*"\([0-9][0-9]*\)\..*/\1/p')"
+    ;;
+esac
+
+if [ "$OS_NAME" = "Darwin" ] && [ -n "$JAVA_MAJOR" ] && [ "$JAVA_MAJOR" -lt 17 ]; then
+  CANDIDATE_JAVA_HOME="$(/usr/libexec/java_home -v 17 2>/dev/null || true)"
+  if [ -n "$CANDIDATE_JAVA_HOME" ] && [ -x "$CANDIDATE_JAVA_HOME/bin/java" ]; then
+    JAVA_HOME="$CANDIDATE_JAVA_HOME"
+    export JAVA_HOME
+    JAVA_CMD="$JAVA_HOME/bin/java"
+  fi
+fi
+
+exec "$JAVA_CMD" -classpath "$WRAPPER_JAR" org.gradle.wrapper.GradleWrapperMain "$@"

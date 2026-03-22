@@ -1,0 +1,201 @@
+{
+  "model_version": "v2ProPlus",
+  "language": "ja",
+  "voices": [
+    {
+      "id": "anon",
+      "display_name": "千早爱音 (anon)",
+      "gpt_model": "GPT_weights_v2ProPlus/anon-e30.ckpt",
+      "sovits_model": "SoVITS_weights_v2ProPlus/anon_e8_s184.pth",
+      "default_reference": "3",
+      "references": [
+        {
+          "id": "3",
+          "display_name": "参考1",
+          "ref_audio": "reference_audio/千早爱音(anon)(new)/3.mp3",
+          "ref_text": "reference_audio/千早爱音(anon)(new)/3.txt"
+        },
+        {
+          "id": "1",
+          "display_name": "参考2",
+          "ref_audio": "reference_audio/千早爱音(anon)(new)/1.mp3",
+          "ref_text": "reference_audio/千早爱音(anon)(new)/1.txt"
+        },
+        {
+          "id": "2",
+          "display_name": "参考3",
+          "ref_audio": "reference_audio/千早爱音(anon)(new)/2.mp3",
+          "ref_text": "reference_audio/千早爱音(anon)(new)/2.txt"
+        },
+        {
+          "id": "4",
+          "display_name": "参考4",
+          "ref_audio": "reference_audio/千早爱音(anon)(new)/4.mp3",
+          "ref_text": "reference_audio/千早爱音(anon)(new)/4.txt"
+        },
+        {
+          "id": "5",
+          "display_name": "参考5",
+          "ref_audio": "reference_audio/千早爱音(anon)(new)/5.mp3",
+          "ref_text": "reference_audio/千早爱音(anon)(new)/5.txt"
+        }
+      ]
+    },
+    {
+      "id": "rana",
+      "display_name": "要樂奈 (rana)",
+      "gpt_model": "GPT_weights_v2ProPlus/rana-e20.ckpt",
+      "sovits_model": "SoVITS_weights_v2ProPlus/rana_e10_s250.pth",
+      "default_reference": "59",
+      "references": [
+        {
+          "id": "59",
+          "display_name": "参考1",
+          "ref_audio": "reference_audio/要樂奈(rana)(new)/59.mp3",
+          "ref_text": "reference_audio/要樂奈(rana)(new)/59.txt"
+        },
+        {
+          "id": "1",
+          "display_name": "参考2",
+          "ref_audio": "reference_audio/要樂奈(rana)(new)/1.mp3",
+          "ref_text": "reference_audio/要樂奈(rana)(new)/1.txt"
+        },
+        {
+          "id": "2",
+          "display_name": "参考3",
+          "ref_audio": "reference_audio/要樂奈(rana)(new)/2.mp3",
+          "ref_text": "reference_audio/要樂奈(rana)(new)/2.txt"
+        },
+        {
+          "id": "3",
+          "display_name": "参考4",
+          "ref_audio": "reference_audio/要樂奈(rana)(new)/3.mp3",
+          "ref_text": "reference_audio/要樂奈(rana)(new)/3.txt"
+        },
+        {
+          "id": "4",
+          "display_name": "参考5",
+          "ref_audio": "reference_audio/要樂奈(rana)(new)/4.mp3",
+          "ref_text": "reference_audio/要樂奈(rana)(new)/4.txt"
+        }
+      ]
+    },
+    {
+      "id": "soyo",
+      "display_name": "長崎素世 (soyo)",
+      "gpt_model": "GPT_weights_v2ProPlus/soyo-e30.ckpt",
+      "sovits_model": "SoVITS_weights_v2ProPlus/soyo_e4_s56.pth",
+      "default_reference": "7",
+      "references": [
+        {
+          "id": "7",
+          "display_name": "参考1",
+          "ref_audio": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/7.mp3",
+          "ref_text": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/7.txt"
+        },
+        {
+          "id": "8",
+          "display_name": "参考2",
+          "ref_audio": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/8.mp3",
+          "ref_text": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/8.txt"
+        },
+        {
+          "id": "9",
+          "display_name": "参考3",
+          "ref_audio": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/9.mp3",
+          "ref_text": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/9.txt"
+        },
+        {
+          "id": "10",
+          "display_name": "参考4",
+          "ref_audio": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/10.mp3",
+          "ref_text": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/10.txt"
+        },
+        {
+          "id": "11",
+          "display_name": "参考5",
+          "ref_audio": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/11.mp3",
+          "ref_text": "reference_audio/長崎素世（月ノ森限定）(soyo)(new)/11.txt"
+        }
+      ]
+    },
+    {
+      "id": "taki",
+      "display_name": "椎名立希 (taki)",
+      "gpt_model": "GPT_weights_v2ProPlus/taki-e20.ckpt",
+      "sovits_model": "SoVITS_weights_v2ProPlus/taki_e8_s216.pth",
+      "default_reference": "47",
+      "references": [
+        {
+          "id": "47",
+          "display_name": "参考1",
+          "ref_audio": "reference_audio/椎名立希(taki)(new)/47.mp3",
+          "ref_text": "reference_audio/椎名立希(taki)(new)/47.txt"
+        },
+        {
+          "id": "48",
+          "display_name": "参考2",
+          "ref_audio": "reference_audio/椎名立希(taki)(new)/48.mp3",
+          "ref_text": "reference_audio/椎名立希(taki)(new)/48.txt"
+        },
+        {
+          "id": "49",
+          "display_name": "参考3",
+          "ref_audio": "reference_audio/椎名立希(taki)(new)/49.mp3",
+          "ref_text": "reference_audio/椎名立希(taki)(new)/49.txt"
+        },
+        {
+          "id": "50",
+          "display_name": "参考4",
+          "ref_audio": "reference_audio/椎名立希(taki)(new)/50.mp3",
+          "ref_text": "reference_audio/椎名立希(taki)(new)/50.txt"
+        },
+        {
+          "id": "51",
+          "display_name": "参考5",
+          "ref_audio": "reference_audio/椎名立希(taki)(new)/51.mp3",
+          "ref_text": "reference_audio/椎名立希(taki)(new)/51.txt"
+        }
+      ]
+    },
+    {
+      "id": "tomori",
+      "display_name": "高松燈 (tomori)",
+      "gpt_model": "GPT_weights_v2ProPlus/tomori-e30.ckpt",
+      "sovits_model": "SoVITS_weights_v2ProPlus/tomori_e8_s184.pth",
+      "default_reference": "47",
+      "references": [
+        {
+          "id": "47",
+          "display_name": "参考1",
+          "ref_audio": "reference_audio/高松燈(tomori)(new)/47.mp3",
+          "ref_text": "reference_audio/高松燈(tomori)(new)/47.txt"
+        },
+        {
+          "id": "48",
+          "display_name": "参考2",
+          "ref_audio": "reference_audio/高松燈(tomori)(new)/48.mp3",
+          "ref_text": "reference_audio/高松燈(tomori)(new)/48.txt"
+        },
+        {
+          "id": "49",
+          "display_name": "参考3",
+          "ref_audio": "reference_audio/高松燈(tomori)(new)/49.mp3",
+          "ref_text": "reference_audio/高松燈(tomori)(new)/49.txt"
+        },
+        {
+          "id": "50",
+          "display_name": "参考4",
+          "ref_audio": "reference_audio/高松燈(tomori)(new)/50.mp3",
+          "ref_text": "reference_audio/高松燈(tomori)(new)/50.txt"
+        },
+        {
+          "id": "51",
+          "display_name": "参考5",
+          "ref_audio": "reference_audio/高松燈(tomori)(new)/51.mp3",
+          "ref_text": "reference_audio/高松燈(tomori)(new)/51.txt"
+        }
+      ]
+    }
+  ]
+}

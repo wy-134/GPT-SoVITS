@@ -1,0 +1,6 @@
+voicepacks_out/
+voicepacks/
+android_app/app/src/main/assets/voicepacks/*/
+android_app/app/src/main/assets/voicepacks/index.json
+android_app/app/src/main/assets/voicepacks/symbols_v2.json
+android_app/local.properties

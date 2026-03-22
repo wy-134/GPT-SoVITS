@@ -1,0 +1,2039 @@
+[
+  {
+    "id": 1,
+    "audio_file": "1.mp3",
+    "text_file": "1.txt",
+    "text": "『ちゃんと準備してから』って",
+    "source_audio": "reference_audio/要樂奈(rana)/『ちゃんと準備してから』って.mp3"
+  },
+  {
+    "id": 2,
+    "audio_file": "2.mp3",
+    "text_file": "2.txt",
+    "text": "『やりきった』って言ってた",
+    "source_audio": "reference_audio/要樂奈(rana)/『やりきった』って言ってた.mp3"
+  },
+  {
+    "id": 3,
+    "audio_file": "3.mp3",
+    "text_file": "3.txt",
+    "text": "あ、逃げた",
+    "source_audio": "reference_audio/要樂奈(rana)/あ、逃げた.mp3"
+  },
+  {
+    "id": 4,
+    "audio_file": "4.mp3",
+    "text_file": "4.txt",
+    "text": "あそこが、よかったのに",
+    "source_audio": "reference_audio/要樂奈(rana)/あそこが、よかったのに.mp3"
+  },
+  {
+    "id": 5,
+    "audio_file": "5.mp3",
+    "text_file": "5.txt",
+    "text": "あそこの三毛と、こっちの三毛",
+    "source_audio": "reference_audio/要樂奈(rana)/あそこの三毛と、こっちの三毛.mp3"
+  },
+  {
+    "id": 6,
+    "audio_file": "6.mp3",
+    "text_file": "6.txt",
+    "text": "あそこの三毛と、こっちの三毛。",
+    "source_audio": "reference_audio/要樂奈(rana)/あそこの三毛と、こっちの三毛。.mp3"
+  },
+  {
+    "id": 7,
+    "audio_file": "7.mp3",
+    "text_file": "7.txt",
+    "text": "あったかい",
+    "source_audio": "reference_audio/要樂奈(rana)/あったかい.mp3"
+  },
+  {
+    "id": 8,
+    "audio_file": "8.mp3",
+    "text_file": "8.txt",
+    "text": "あったかいの、足りない",
+    "source_audio": "reference_audio/要樂奈(rana)/あったかいの、足りない.mp3"
+  },
+  {
+    "id": 9,
+    "audio_file": "9.mp3",
+    "text_file": "9.txt",
+    "text": "あと、ギター弾くのも好き",
+    "source_audio": "reference_audio/要樂奈(rana)/あと、ギター弾くのも好き.mp3"
+  },
+  {
+    "id": 10,
+    "audio_file": "10.mp3",
+    "text_file": "10.txt",
+    "text": "あと少しで終わる",
+    "source_audio": "reference_audio/要樂奈(rana)/あと少しで終わる.mp3"
+  },
+  {
+    "id": 11,
+    "audio_file": "11.mp3",
+    "text_file": "11.txt",
+    "text": "あのんのギター、よかった",
+    "source_audio": "reference_audio/要樂奈(rana)/あのんのギター、よかった.mp3"
+  },
+  {
+    "id": 12,
+    "audio_file": "12.mp3",
+    "text_file": "12.txt",
+    "text": "あのギター、新顔",
+    "source_audio": "reference_audio/要樂奈(rana)/あのギター、新顔.mp3"
+  },
+  {
+    "id": 13,
+    "audio_file": "13.mp3",
+    "text_file": "13.txt",
+    "text": "いいにおい",
+    "source_audio": "reference_audio/要樂奈(rana)/いいにおい.mp3"
+  },
+  {
+    "id": 14,
+    "audio_file": "14.mp3",
+    "text_file": "14.txt",
+    "text": "いいにおいの弦はいい音",
+    "source_audio": "reference_audio/要樂奈(rana)/いいにおいの弦はいい音.mp3"
+  },
+  {
+    "id": 15,
+    "audio_file": "15.mp3",
+    "text_file": "15.txt",
+    "text": "いいライブは、みんな準備できてる",
+    "source_audio": "reference_audio/要樂奈(rana)/いいライブは、みんな準備できてる.mp3"
+  },
+  {
+    "id": 16,
+    "audio_file": "16.mp3",
+    "text_file": "16.txt",
+    "text": "いいライブは、みんな準備できてる。",
+    "source_audio": "reference_audio/要樂奈(rana)/いいライブは、みんな準備できてる。.mp3"
+  },
+  {
+    "id": 17,
+    "audio_file": "17.mp3",
+    "text_file": "17.txt",
+    "text": "いける。ライブやる",
+    "source_audio": "reference_audio/要樂奈(rana)/いける。ライブやる.mp3"
+  },
+  {
+    "id": 18,
+    "audio_file": "18.mp3",
+    "text_file": "18.txt",
+    "text": "いっぱいくれた。だからつけてる",
+    "source_audio": "reference_audio/要樂奈(rana)/いっぱいくれた。だからつけてる.mp3"
+  },
+  {
+    "id": 19,
+    "audio_file": "19.mp3",
+    "text_file": "19.txt",
+    "text": "いっぱいバンドする",
+    "source_audio": "reference_audio/要樂奈(rana)/いっぱいバンドする.mp3"
+  },
+  {
+    "id": 20,
+    "audio_file": "20.mp3",
+    "text_file": "20.txt",
+    "text": "いっぱい弾けた。満足",
+    "source_audio": "reference_audio/要樂奈(rana)/いっぱい弾けた。満足.mp3"
+  },
+  {
+    "id": 21,
+    "audio_file": "21.mp3",
+    "text_file": "21.txt",
+    "text": "いま、猫と集会中",
+    "source_audio": "reference_audio/要樂奈(rana)/いま、猫と集会中.mp3"
+  },
+  {
+    "id": 22,
+    "audio_file": "22.mp3",
+    "text_file": "22.txt",
+    "text": "いらっしゃい",
+    "source_audio": "reference_audio/要樂奈(rana)/いらっしゃい.mp3"
+  },
+  {
+    "id": 23,
+    "audio_file": "23.mp3",
+    "text_file": "23.txt",
+    "text": "うまい空気",
+    "source_audio": "reference_audio/要樂奈(rana)/うまい空気.mp3"
+  },
+  {
+    "id": 24,
+    "audio_file": "24.mp3",
+    "text_file": "24.txt",
+    "text": "うまい空気、たくさん吸える",
+    "source_audio": "reference_audio/要樂奈(rana)/うまい空気、たくさん吸える.mp3"
+  },
+  {
+    "id": 25,
+    "audio_file": "25.mp3",
+    "text_file": "25.txt",
+    "text": "うまい空気、よろしく",
+    "source_audio": "reference_audio/要樂奈(rana)/うまい空気、よろしく.mp3"
+  },
+  {
+    "id": 26,
+    "audio_file": "26.mp3",
+    "text_file": "26.txt",
+    "text": "うまい空気、吸わせてくれるって",
+    "source_audio": "reference_audio/要樂奈(rana)/うまい空気、吸わせてくれるって.mp3"
+  },
+  {
+    "id": 27,
+    "audio_file": "27.mp3",
+    "text_file": "27.txt",
+    "text": "うん、この曲好き",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、この曲好き.mp3"
+  },
+  {
+    "id": 28,
+    "audio_file": "28.mp3",
+    "text_file": "28.txt",
+    "text": "うん、ひなたぼっこ",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、ひなたぼっこ.mp3"
+  },
+  {
+    "id": 29,
+    "audio_file": "29.mp3",
+    "text_file": "29.txt",
+    "text": "うん、りっきー",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、りっきー.mp3"
+  },
+  {
+    "id": 30,
+    "audio_file": "30.mp3",
+    "text_file": "30.txt",
+    "text": "うん、わかった",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、わかった.mp3"
+  },
+  {
+    "id": 31,
+    "audio_file": "31.mp3",
+    "text_file": "31.txt",
+    "text": "うん、わたしも書ける？",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、わたしも書ける？.mp3"
+  },
+  {
+    "id": 32,
+    "audio_file": "32.mp3",
+    "text_file": "32.txt",
+    "text": "うん、好き",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、好き.mp3"
+  },
+  {
+    "id": 33,
+    "audio_file": "33.mp3",
+    "text_file": "33.txt",
+    "text": "うん、準備は必要？",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、準備は必要？.mp3"
+  },
+  {
+    "id": 34,
+    "audio_file": "34.mp3",
+    "text_file": "34.txt",
+    "text": "うん、理由？",
+    "source_audio": "reference_audio/要樂奈(rana)/うん、理由？.mp3"
+  },
+  {
+    "id": 35,
+    "audio_file": "35.mp3",
+    "text_file": "35.txt",
+    "text": "うん。あと、お蕎麦",
+    "source_audio": "reference_audio/要樂奈(rana)/うん。あと、お蕎麦.mp3"
+  },
+  {
+    "id": 36,
+    "audio_file": "36.mp3",
+    "text_file": "36.txt",
+    "text": "うん。ありがと",
+    "source_audio": "reference_audio/要樂奈(rana)/うん。ありがと.mp3"
+  },
+  {
+    "id": 37,
+    "audio_file": "37.mp3",
+    "text_file": "37.txt",
+    "text": "うん。ライブ、たくさんやった",
+    "source_audio": "reference_audio/要樂奈(rana)/うん。ライブ、たくさんやった.mp3"
+  },
+  {
+    "id": 38,
+    "audio_file": "38.mp3",
+    "text_file": "38.txt",
+    "text": "うん？何となく",
+    "source_audio": "reference_audio/要樂奈(rana)/うん？何となく.mp3"
+  },
+  {
+    "id": 39,
+    "audio_file": "39.mp3",
+    "text_file": "39.txt",
+    "text": "おお……抹茶ドリンクフェア",
+    "source_audio": "reference_audio/要樂奈(rana)/おお……抹茶ドリンクフェア.mp3"
+  },
+  {
+    "id": 40,
+    "audio_file": "40.mp3",
+    "text_file": "40.txt",
+    "text": "おばあちゃんにも同じこと聞かれた",
+    "source_audio": "reference_audio/要樂奈(rana)/おばあちゃんにも同じこと聞かれた.mp3"
+  },
+  {
+    "id": 41,
+    "audio_file": "41.mp3",
+    "text_file": "41.txt",
+    "text": "おばあちゃんにも同じこと聞かれた。",
+    "source_audio": "reference_audio/要樂奈(rana)/おばあちゃんにも同じこと聞かれた。.mp3"
+  },
+  {
+    "id": 42,
+    "audio_file": "42.mp3",
+    "text_file": "42.txt",
+    "text": "おばあちゃんの",
+    "source_audio": "reference_audio/要樂奈(rana)/おばあちゃんの.mp3"
+  },
+  {
+    "id": 43,
+    "audio_file": "43.mp3",
+    "text_file": "43.txt",
+    "text": "おばあちゃんのが、一番かっこいい",
+    "source_audio": "reference_audio/要樂奈(rana)/おばあちゃんのが、一番かっこいい.mp3"
+  },
+  {
+    "id": 44,
+    "audio_file": "44.mp3",
+    "text_file": "44.txt",
+    "text": "おばあちゃんのが、一番かっこいい。",
+    "source_audio": "reference_audio/要樂奈(rana)/おばあちゃんのが、一番かっこいい。.mp3"
+  },
+  {
+    "id": 45,
+    "audio_file": "45.mp3",
+    "text_file": "45.txt",
+    "text": "おもしれーバンド",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれーバンド.mp3"
+  },
+  {
+    "id": 46,
+    "audio_file": "46.mp3",
+    "text_file": "46.txt",
+    "text": "おもしれーバンド。",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれーバンド。.mp3"
+  },
+  {
+    "id": 47,
+    "audio_file": "47.mp3",
+    "text_file": "47.txt",
+    "text": "おもしれー女",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれー女.mp3"
+  },
+  {
+    "id": 48,
+    "audio_file": "48.mp3",
+    "text_file": "48.txt",
+    "text": "おもしれー女がいる",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれー女がいる.mp3"
+  },
+  {
+    "id": 49,
+    "audio_file": "49.mp3",
+    "text_file": "49.txt",
+    "text": "おもしれー女の子と、バンドやる",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれー女の子と、バンドやる.mp3"
+  },
+  {
+    "id": 50,
+    "audio_file": "50.mp3",
+    "text_file": "50.txt",
+    "text": "おもしれ女の子",
+    "source_audio": "reference_audio/要樂奈(rana)/おもしれ女の子.mp3"
+  },
+  {
+    "id": 51,
+    "audio_file": "51.mp3",
+    "text_file": "51.txt",
+    "text": "お客さん",
+    "source_audio": "reference_audio/要樂奈(rana)/お客さん.mp3"
+  },
+  {
+    "id": 52,
+    "audio_file": "52.mp3",
+    "text_file": "52.txt",
+    "text": "お客さんたち、楽しそう",
+    "source_audio": "reference_audio/要樂奈(rana)/お客さんたち、楽しそう.mp3"
+  },
+  {
+    "id": 53,
+    "audio_file": "53.mp3",
+    "text_file": "53.txt",
+    "text": "お気に入り",
+    "source_audio": "reference_audio/要樂奈(rana)/お気に入り.mp3"
+  },
+  {
+    "id": 54,
+    "audio_file": "54.mp3",
+    "text_file": "54.txt",
+    "text": "お腹すいた",
+    "source_audio": "reference_audio/要樂奈(rana)/お腹すいた.mp3"
+  },
+  {
+    "id": 55,
+    "audio_file": "55.mp3",
+    "text_file": "55.txt",
+    "text": "お菓子もくれる。いいやつら",
+    "source_audio": "reference_audio/要樂奈(rana)/お菓子もくれる。いいやつら.mp3"
+  },
+  {
+    "id": 56,
+    "audio_file": "56.mp3",
+    "text_file": "56.txt",
+    "text": "お蕎麦。コンビニで買ってきた",
+    "source_audio": "reference_audio/要樂奈(rana)/お蕎麦。コンビニで買ってきた.mp3"
+  },
+  {
+    "id": 57,
+    "audio_file": "57.mp3",
+    "text_file": "57.txt",
+    "text": "かっこよかった。そよは弾かない？",
+    "source_audio": "reference_audio/要樂奈(rana)/かっこよかった。そよは弾かない？.mp3"
+  },
+  {
+    "id": 58,
+    "audio_file": "58.mp3",
+    "text_file": "58.txt",
+    "text": "きっと伝わらない",
+    "source_audio": "reference_audio/要樂奈(rana)/きっと伝わらない.mp3"
+  },
+  {
+    "id": 59,
+    "audio_file": "59.mp3",
+    "text_file": "59.txt",
+    "text": "けど、ここには、おもしれー女がいるから",
+    "source_audio": "reference_audio/要樂奈(rana)/けど、ここには、おもしれー女がいるから.mp3"
+  },
+  {
+    "id": 60,
+    "audio_file": "60.mp3",
+    "text_file": "60.txt",
+    "text": "この前、じゅうなな弦のベース見た",
+    "source_audio": "reference_audio/要樂奈(rana)/この前、じゅうなな弦のベース見た.mp3"
+  },
+  {
+    "id": 61,
+    "audio_file": "61.mp3",
+    "text_file": "61.txt",
+    "text": "この前の。楽しかった……ライブまだ？",
+    "source_audio": "reference_audio/要樂奈(rana)/この前の。楽しかった……ライブまだ？.mp3"
+  },
+  {
+    "id": 62,
+    "audio_file": "62.mp3",
+    "text_file": "62.txt",
+    "text": "この前？",
+    "source_audio": "reference_audio/要樂奈(rana)/この前？.mp3"
+  },
+  {
+    "id": 63,
+    "audio_file": "63.mp3",
+    "text_file": "63.txt",
+    "text": "これにする",
+    "source_audio": "reference_audio/要樂奈(rana)/これにする.mp3"
+  },
+  {
+    "id": 64,
+    "audio_file": "64.mp3",
+    "text_file": "64.txt",
+    "text": "さっきの練習、また間違えてた",
+    "source_audio": "reference_audio/要樂奈(rana)/さっきの練習、また間違えてた.mp3"
+  },
+  {
+    "id": 65,
+    "audio_file": "65.mp3",
+    "text_file": "65.txt",
+    "text": "さむい",
+    "source_audio": "reference_audio/要樂奈(rana)/さむい.mp3"
+  },
+  {
+    "id": 66,
+    "audio_file": "66.mp3",
+    "text_file": "66.txt",
+    "text": "さむいけど、あったかい",
+    "source_audio": "reference_audio/要樂奈(rana)/さむいけど、あったかい.mp3"
+  },
+  {
+    "id": 67,
+    "audio_file": "67.mp3",
+    "text_file": "67.txt",
+    "text": "さむくて、ねむい",
+    "source_audio": "reference_audio/要樂奈(rana)/さむくて、ねむい.mp3"
+  },
+  {
+    "id": 68,
+    "audio_file": "68.mp3",
+    "text_file": "68.txt",
+    "text": "さーや、会ったらいつもパンくれる",
+    "source_audio": "reference_audio/要樂奈(rana)/さーや、会ったらいつもパンくれる.mp3"
+  },
+  {
+    "id": 69,
+    "audio_file": "69.mp3",
+    "text_file": "69.txt",
+    "text": "じゃあ、しなくていい",
+    "source_audio": "reference_audio/要樂奈(rana)/じゃあ、しなくていい.mp3"
+  },
+  {
+    "id": 70,
+    "audio_file": "70.mp3",
+    "text_file": "70.txt",
+    "text": "すみっこにいたギター、いなくなってる",
+    "source_audio": "reference_audio/要樂奈(rana)/すみっこにいたギター、いなくなってる.mp3"
+  },
+  {
+    "id": 71,
+    "audio_file": "71.mp3",
+    "text_file": "71.txt",
+    "text": "ずっとさむい",
+    "source_audio": "reference_audio/要樂奈(rana)/ずっとさむい.mp3"
+  },
+  {
+    "id": 72,
+    "audio_file": "72.mp3",
+    "text_file": "72.txt",
+    "text": "そう。ギターは全部覚えてる……あ",
+    "source_audio": "reference_audio/要樂奈(rana)/そう。ギターは全部覚えてる……あ.mp3"
+  },
+  {
+    "id": 73,
+    "audio_file": "73.mp3",
+    "text_file": "73.txt",
+    "text": "そう。ミラキュラスカーレット",
+    "source_audio": "reference_audio/要樂奈(rana)/そう。ミラキュラスカーレット.mp3"
+  },
+  {
+    "id": 74,
+    "audio_file": "74.mp3",
+    "text_file": "74.txt",
+    "text": "そうなの？",
+    "source_audio": "reference_audio/要樂奈(rana)/そうなの？.mp3"
+  },
+  {
+    "id": 75,
+    "audio_file": "75.mp3",
+    "text_file": "75.txt",
+    "text": "そうやって、遊んでた",
+    "source_audio": "reference_audio/要樂奈(rana)/そうやって、遊んでた.mp3"
+  },
+  {
+    "id": 76,
+    "audio_file": "76.mp3",
+    "text_file": "76.txt",
+    "text": "そこのベンチ、あっちの木の上、屋上のてっぺん……まだまだある",
+    "source_audio": "reference_audio/要樂奈(rana)/そこのベンチ、あっちの木の上、屋上のてっぺん……まだまだある.mp3"
+  },
+  {
+    "id": 77,
+    "audio_file": "77.mp3",
+    "text_file": "77.txt",
+    "text": "そこのベンチ、あっちの木の上、屋上のてっぺん、まだまだある。",
+    "source_audio": "reference_audio/要樂奈(rana)/そこのベンチ、あっちの木の上、屋上のてっぺん、まだまだある。.mp3"
+  },
+  {
+    "id": 78,
+    "audio_file": "78.mp3",
+    "text_file": "78.txt",
+    "text": "そっちは、いなくなった？",
+    "source_audio": "reference_audio/要樂奈(rana)/そっちは、いなくなった？.mp3"
+  },
+  {
+    "id": 79,
+    "audio_file": "79.mp3",
+    "text_file": "79.txt",
+    "text": "そのほうが、面白い？",
+    "source_audio": "reference_audio/要樂奈(rana)/そのほうが、面白い？.mp3"
+  },
+  {
+    "id": 80,
+    "audio_file": "80.mp3",
+    "text_file": "80.txt",
+    "text": "そよ、楽しそうだった",
+    "source_audio": "reference_audio/要樂奈(rana)/そよ、楽しそうだった.mp3"
+  },
+  {
+    "id": 81,
+    "audio_file": "81.mp3",
+    "text_file": "81.txt",
+    "text": "それしてたら、すごい怒られた",
+    "source_audio": "reference_audio/要樂奈(rana)/それしてたら、すごい怒られた.mp3"
+  },
+  {
+    "id": 82,
+    "audio_file": "82.mp3",
+    "text_file": "82.txt",
+    "text": "それで、なくなった",
+    "source_audio": "reference_audio/要樂奈(rana)/それで、なくなった.mp3"
+  },
+  {
+    "id": 83,
+    "audio_file": "83.mp3",
+    "text_file": "83.txt",
+    "text": "たくさんいた",
+    "source_audio": "reference_audio/要樂奈(rana)/たくさんいた.mp3"
+  },
+  {
+    "id": 84,
+    "audio_file": "84.mp3",
+    "text_file": "84.txt",
+    "text": "たぶん。幸せになれ",
+    "source_audio": "reference_audio/要樂奈(rana)/たぶん。幸せになれ.mp3"
+  },
+  {
+    "id": 85,
+    "audio_file": "85.mp3",
+    "text_file": "85.txt",
+    "text": "たへてない",
+    "source_audio": "reference_audio/要樂奈(rana)/たへてない.mp3"
+  },
+  {
+    "id": 86,
+    "audio_file": "86.mp3",
+    "text_file": "86.txt",
+    "text": "だから、またライブやる",
+    "source_audio": "reference_audio/要樂奈(rana)/だから、またライブやる.mp3"
+  },
+  {
+    "id": 87,
+    "audio_file": "87.mp3",
+    "text_file": "87.txt",
+    "text": "だから、一緒に弾いてて楽しい",
+    "source_audio": "reference_audio/要樂奈(rana)/だから、一緒に弾いてて楽しい.mp3"
+  },
+  {
+    "id": 88,
+    "audio_file": "88.mp3",
+    "text_file": "88.txt",
+    "text": "だから、待ってたのに……",
+    "source_audio": "reference_audio/要樂奈(rana)/だから、待ってたのに…….mp3"
+  },
+  {
+    "id": 89,
+    "audio_file": "89.mp3",
+    "text_file": "89.txt",
+    "text": "ちゃんと、戻ってくる",
+    "source_audio": "reference_audio/要樂奈(rana)/ちゃんと、戻ってくる.mp3"
+  },
+  {
+    "id": 90,
+    "audio_file": "90.mp3",
+    "text_file": "90.txt",
+    "text": "ちゃんとしなかったら、怒られるの",
+    "source_audio": "reference_audio/要樂奈(rana)/ちゃんとしなかったら、怒られるの.mp3"
+  },
+  {
+    "id": 91,
+    "audio_file": "91.mp3",
+    "text_file": "91.txt",
+    "text": "ちゃんとしなかったら、怒られるの？",
+    "source_audio": "reference_audio/要樂奈(rana)/ちゃんとしなかったら、怒られるの？.mp3"
+  },
+  {
+    "id": 92,
+    "audio_file": "92.mp3",
+    "text_file": "92.txt",
+    "text": "ちゃんと準備してからって",
+    "source_audio": "reference_audio/要樂奈(rana)/ちゃんと準備してからって.mp3"
+  },
+  {
+    "id": 93,
+    "audio_file": "93.mp3",
+    "text_file": "93.txt",
+    "text": "ついさっき。……弾いていい？",
+    "source_audio": "reference_audio/要樂奈(rana)/ついさっき。……弾いていい？.mp3"
+  },
+  {
+    "id": 94,
+    "audio_file": "94.mp3",
+    "text_file": "94.txt",
+    "text": "ついさっき。弾いていい？",
+    "source_audio": "reference_audio/要樂奈(rana)/ついさっき。弾いていい？.mp3"
+  },
+  {
+    "id": 95,
+    "audio_file": "95.mp3",
+    "text_file": "95.txt",
+    "text": "つまんねーライブ。帰る",
+    "source_audio": "reference_audio/要樂奈(rana)/つまんねーライブ。帰る.mp3"
+  },
+  {
+    "id": 96,
+    "audio_file": "96.mp3",
+    "text_file": "96.txt",
+    "text": "つまんねー女の子",
+    "source_audio": "reference_audio/要樂奈(rana)/つまんねー女の子.mp3"
+  },
+  {
+    "id": 97,
+    "audio_file": "97.mp3",
+    "text_file": "97.txt",
+    "text": "つまんねー女ばっかだった",
+    "source_audio": "reference_audio/要樂奈(rana)/つまんねー女ばっかだった.mp3"
+  },
+  {
+    "id": 98,
+    "audio_file": "98.mp3",
+    "text_file": "98.txt",
+    "text": "できた。送る",
+    "source_audio": "reference_audio/要樂奈(rana)/できた。送る.mp3"
+  },
+  {
+    "id": 99,
+    "audio_file": "99.mp3",
+    "text_file": "99.txt",
+    "text": "でも、ちゃんとバンドやりきる",
+    "source_audio": "reference_audio/要樂奈(rana)/でも、ちゃんとバンドやりきる.mp3"
+  },
+  {
+    "id": 100,
+    "audio_file": "100.mp3",
+    "text_file": "100.txt",
+    "text": "でも、まだ足りない",
+    "source_audio": "reference_audio/要樂奈(rana)/でも、まだ足りない.mp3"
+  },
+  {
+    "id": 101,
+    "audio_file": "101.mp3",
+    "text_file": "101.txt",
+    "text": "でも、居場所って、また誰かが作るんだって",
+    "source_audio": "reference_audio/要樂奈(rana)/でも、居場所って、また誰かが作るんだって.mp3"
+  },
+  {
+    "id": 102,
+    "audio_file": "102.mp3",
+    "text_file": "102.txt",
+    "text": "でも、弾けてる",
+    "source_audio": "reference_audio/要樂奈(rana)/でも、弾けてる.mp3"
+  },
+  {
+    "id": 103,
+    "audio_file": "103.mp3",
+    "text_file": "103.txt",
+    "text": "でも、熱いと食べられない",
+    "source_audio": "reference_audio/要樂奈(rana)/でも、熱いと食べられない.mp3"
+  },
+  {
+    "id": 104,
+    "audio_file": "104.mp3",
+    "text_file": "104.txt",
+    "text": "ともり、やっぱりおもしれー女の子",
+    "source_audio": "reference_audio/要樂奈(rana)/ともり、やっぱりおもしれー女の子.mp3"
+  },
+  {
+    "id": 105,
+    "audio_file": "105.mp3",
+    "text_file": "105.txt",
+    "text": "ともり、ライブになるとおもしろい",
+    "source_audio": "reference_audio/要樂奈(rana)/ともり、ライブになるとおもしろい.mp3"
+  },
+  {
+    "id": 106,
+    "audio_file": "106.mp3",
+    "text_file": "106.txt",
+    "text": "ともりとあのん",
+    "source_audio": "reference_audio/要樂奈(rana)/ともりとあのん.mp3"
+  },
+  {
+    "id": 107,
+    "audio_file": "107.mp3",
+    "text_file": "107.txt",
+    "text": "ともりのライブ、もう始まってる。早くやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/ともりのライブ、もう始まってる。早くやろ.mp3"
+  },
+  {
+    "id": 108,
+    "audio_file": "108.mp3",
+    "text_file": "108.txt",
+    "text": "ともりのライブ、もう始まってる。早くやろ！",
+    "source_audio": "reference_audio/要樂奈(rana)/ともりのライブ、もう始まってる。早くやろ！.mp3"
+  },
+  {
+    "id": 109,
+    "audio_file": "109.mp3",
+    "text_file": "109.txt",
+    "text": "ともりみたいなの、見たことない",
+    "source_audio": "reference_audio/要樂奈(rana)/ともりみたいなの、見たことない.mp3"
+  },
+  {
+    "id": 110,
+    "audio_file": "110.mp3",
+    "text_file": "110.txt",
+    "text": "ともり？",
+    "source_audio": "reference_audio/要樂奈(rana)/ともり？.mp3"
+  },
+  {
+    "id": 111,
+    "audio_file": "111.mp3",
+    "text_file": "111.txt",
+    "text": "どこにいる、返事しろ、メッセ見ろ",
+    "source_audio": "reference_audio/要樂奈(rana)/どこにいる、返事しろ、メッセ見ろ.mp3"
+  },
+  {
+    "id": 112,
+    "audio_file": "112.mp3",
+    "text_file": "112.txt",
+    "text": "どっちも三毛。でも、違う模様",
+    "source_audio": "reference_audio/要樂奈(rana)/どっちも三毛。でも、違う模様.mp3"
+  },
+  {
+    "id": 113,
+    "audio_file": "113.mp3",
+    "text_file": "113.txt",
+    "text": "どれもいい音。でも……",
+    "source_audio": "reference_audio/要樂奈(rana)/どれもいい音。でも…….mp3"
+  },
+  {
+    "id": 114,
+    "audio_file": "114.mp3",
+    "text_file": "114.txt",
+    "text": "なくなったから。息、できなかった",
+    "source_audio": "reference_audio/要樂奈(rana)/なくなったから。息、できなかった.mp3"
+  },
+  {
+    "id": 115,
+    "audio_file": "115.mp3",
+    "text_file": "115.txt",
+    "text": "なった。ライブやる",
+    "source_audio": "reference_audio/要樂奈(rana)/なった。ライブやる.mp3"
+  },
+  {
+    "id": 116,
+    "audio_file": "116.mp3",
+    "text_file": "116.txt",
+    "text": "なんでもない",
+    "source_audio": "reference_audio/要樂奈(rana)/なんでもない.mp3"
+  },
+  {
+    "id": 117,
+    "audio_file": "117.mp3",
+    "text_file": "117.txt",
+    "text": "ねこなら、伝わるのに",
+    "source_audio": "reference_audio/要樂奈(rana)/ねこなら、伝わるのに.mp3"
+  },
+  {
+    "id": 118,
+    "audio_file": "118.mp3",
+    "text_file": "118.txt",
+    "text": "はい、ベース",
+    "source_audio": "reference_audio/要樂奈(rana)/はい、ベース.mp3"
+  },
+  {
+    "id": 119,
+    "audio_file": "119.mp3",
+    "text_file": "119.txt",
+    "text": "ふうん、今見た",
+    "source_audio": "reference_audio/要樂奈(rana)/ふうん、今見た.mp3"
+  },
+  {
+    "id": 120,
+    "audio_file": "120.mp3",
+    "text_file": "120.txt",
+    "text": "ふうん。わかった",
+    "source_audio": "reference_audio/要樂奈(rana)/ふうん。わかった.mp3"
+  },
+  {
+    "id": 121,
+    "audio_file": "121.mp3",
+    "text_file": "121.txt",
+    "text": "ふふっ。おもしれーライブ",
+    "source_audio": "reference_audio/要樂奈(rana)/ふふっ。おもしれーライブ.mp3"
+  },
+  {
+    "id": 122,
+    "audio_file": "122.mp3",
+    "text_file": "122.txt",
+    "text": "ふふん。秘密",
+    "source_audio": "reference_audio/要樂奈(rana)/ふふん。秘密.mp3"
+  },
+  {
+    "id": 123,
+    "audio_file": "123.mp3",
+    "text_file": "123.txt",
+    "text": "ぷは、うまかった",
+    "source_audio": "reference_audio/要樂奈(rana)/ぷは、うまかった.mp3"
+  },
+  {
+    "id": 124,
+    "audio_file": "124.mp3",
+    "text_file": "124.txt",
+    "text": "ほんと。わたしもわかる",
+    "source_audio": "reference_audio/要樂奈(rana)/ほんと。わたしもわかる.mp3"
+  },
+  {
+    "id": 125,
+    "audio_file": "125.mp3",
+    "text_file": "125.txt",
+    "text": "まだ弾きたい",
+    "source_audio": "reference_audio/要樂奈(rana)/まだ弾きたい.mp3"
+  },
+  {
+    "id": 126,
+    "audio_file": "126.mp3",
+    "text_file": "126.txt",
+    "text": "まだ弾ける？弾きたい",
+    "source_audio": "reference_audio/要樂奈(rana)/まだ弾ける？弾きたい.mp3"
+  },
+  {
+    "id": 127,
+    "audio_file": "127.mp3",
+    "text_file": "127.txt",
+    "text": "まぶしい……あつい",
+    "source_audio": "reference_audio/要樂奈(rana)/まぶしい……あつい.mp3"
+  },
+  {
+    "id": 128,
+    "audio_file": "128.mp3",
+    "text_file": "128.txt",
+    "text": "みんな、歓迎してる",
+    "source_audio": "reference_audio/要樂奈(rana)/みんな、歓迎してる.mp3"
+  },
+  {
+    "id": 129,
+    "audio_file": "129.mp3",
+    "text_file": "129.txt",
+    "text": "めんどくさいって",
+    "source_audio": "reference_audio/要樂奈(rana)/めんどくさいって.mp3"
+  },
+  {
+    "id": 130,
+    "audio_file": "130.mp3",
+    "text_file": "130.txt",
+    "text": "もういい？おやすみ",
+    "source_audio": "reference_audio/要樂奈(rana)/もういい？おやすみ.mp3"
+  },
+  {
+    "id": 131,
+    "audio_file": "131.mp3",
+    "text_file": "131.txt",
+    "text": "もういい？早くバンドやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/もういい？早くバンドやろ.mp3"
+  },
+  {
+    "id": 132,
+    "audio_file": "132.mp3",
+    "text_file": "132.txt",
+    "text": "もういい？早くバンドやろ！",
+    "source_audio": "reference_audio/要樂奈(rana)/もういい？早くバンドやろ！.mp3"
+  },
+  {
+    "id": 133,
+    "audio_file": "133.mp3",
+    "text_file": "133.txt",
+    "text": "もうちょっとしたら、RiNG行く",
+    "source_audio": "reference_audio/要樂奈(rana)/もうちょっとしたら、RiNG行く.mp3"
+  },
+  {
+    "id": 134,
+    "audio_file": "134.mp3",
+    "text_file": "134.txt",
+    "text": "もしもし。今？散歩してる",
+    "source_audio": "reference_audio/要樂奈(rana)/もしもし。今？散歩してる.mp3"
+  },
+  {
+    "id": 135,
+    "audio_file": "135.mp3",
+    "text_file": "135.txt",
+    "text": "もっと、弾きたい",
+    "source_audio": "reference_audio/要樂奈(rana)/もっと、弾きたい.mp3"
+  },
+  {
+    "id": 136,
+    "audio_file": "136.mp3",
+    "text_file": "136.txt",
+    "text": "もっと欲しい",
+    "source_audio": "reference_audio/要樂奈(rana)/もっと欲しい.mp3"
+  },
+  {
+    "id": 137,
+    "audio_file": "137.mp3",
+    "text_file": "137.txt",
+    "text": "やりきったって言ってた",
+    "source_audio": "reference_audio/要樂奈(rana)/やりきったって言ってた.mp3"
+  },
+  {
+    "id": 138,
+    "audio_file": "138.mp3",
+    "text_file": "138.txt",
+    "text": "やりきる",
+    "source_audio": "reference_audio/要樂奈(rana)/やりきる.mp3"
+  },
+  {
+    "id": 139,
+    "audio_file": "139.mp3",
+    "text_file": "139.txt",
+    "text": "やりたい時に、バンドやる",
+    "source_audio": "reference_audio/要樂奈(rana)/やりたい時に、バンドやる.mp3"
+  },
+  {
+    "id": 140,
+    "audio_file": "140.mp3",
+    "text_file": "140.txt",
+    "text": "よく遊んでる",
+    "source_audio": "reference_audio/要樂奈(rana)/よく遊んでる.mp3"
+  },
+  {
+    "id": 141,
+    "audio_file": "141.mp3",
+    "text_file": "141.txt",
+    "text": "りっきー、ドラムやって",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきー、ドラムやって.mp3"
+  },
+  {
+    "id": 142,
+    "audio_file": "142.mp3",
+    "text_file": "142.txt",
+    "text": "りっきー、ライブしてくれない",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきー、ライブしてくれない.mp3"
+  },
+  {
+    "id": 143,
+    "audio_file": "143.mp3",
+    "text_file": "143.txt",
+    "text": "りっきー、嬉しそう",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきー、嬉しそう.mp3"
+  },
+  {
+    "id": 144,
+    "audio_file": "144.mp3",
+    "text_file": "144.txt",
+    "text": "りっきー。ライブいつ？",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきー。ライブいつ？.mp3"
+  },
+  {
+    "id": 145,
+    "audio_file": "145.mp3",
+    "text_file": "145.txt",
+    "text": "りっきーいる？",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきーいる？.mp3"
+  },
+  {
+    "id": 146,
+    "audio_file": "146.mp3",
+    "text_file": "146.txt",
+    "text": "りっきーも、わたしも。欲しいもの、一緒だから",
+    "source_audio": "reference_audio/要樂奈(rana)/りっきーも、わたしも。欲しいもの、一緒だから.mp3"
+  },
+  {
+    "id": 147,
+    "audio_file": "147.mp3",
+    "text_file": "147.txt",
+    "text": "りりちゃん",
+    "source_audio": "reference_audio/要樂奈(rana)/りりちゃん.mp3"
+  },
+  {
+    "id": 148,
+    "audio_file": "148.mp3",
+    "text_file": "148.txt",
+    "text": "わかった。きゅう弦ギター弾いてもらう",
+    "source_audio": "reference_audio/要樂奈(rana)/わかった。きゅう弦ギター弾いてもらう.mp3"
+  },
+  {
+    "id": 149,
+    "audio_file": "149.mp3",
+    "text_file": "149.txt",
+    "text": "わかった。仲良しの猫にあげる",
+    "source_audio": "reference_audio/要樂奈(rana)/わかった。仲良しの猫にあげる.mp3"
+  },
+  {
+    "id": 150,
+    "audio_file": "150.mp3",
+    "text_file": "150.txt",
+    "text": "わかった。要楽奈、ギター",
+    "source_audio": "reference_audio/要樂奈(rana)/わかった。要楽奈、ギター.mp3"
+  },
+  {
+    "id": 151,
+    "audio_file": "151.mp3",
+    "text_file": "151.txt",
+    "text": "わからない",
+    "source_audio": "reference_audio/要樂奈(rana)/わからない.mp3"
+  },
+  {
+    "id": 152,
+    "audio_file": "152.mp3",
+    "text_file": "152.txt",
+    "text": "わかる。エサくれたら撫でさせてやるって",
+    "source_audio": "reference_audio/要樂奈(rana)/わかる。エサくれたら撫でさせてやるって.mp3"
+  },
+  {
+    "id": 153,
+    "audio_file": "153.mp3",
+    "text_file": "153.txt",
+    "text": "わかんない",
+    "source_audio": "reference_audio/要樂奈(rana)/わかんない.mp3"
+  },
+  {
+    "id": 154,
+    "audio_file": "154.mp3",
+    "text_file": "154.txt",
+    "text": "わたしが、ずっといた場所",
+    "source_audio": "reference_audio/要樂奈(rana)/わたしが、ずっといた場所.mp3"
+  },
+  {
+    "id": 155,
+    "audio_file": "155.mp3",
+    "text_file": "155.txt",
+    "text": "わたしも、やりたい",
+    "source_audio": "reference_audio/要樂奈(rana)/わたしも、やりたい.mp3"
+  },
+  {
+    "id": 156,
+    "audio_file": "156.mp3",
+    "text_file": "156.txt",
+    "text": "わたしも、りっきーも、嬉しい",
+    "source_audio": "reference_audio/要樂奈(rana)/わたしも、りっきーも、嬉しい.mp3"
+  },
+  {
+    "id": 157,
+    "audio_file": "157.mp3",
+    "text_file": "157.txt",
+    "text": "わたしもしてる。朝活",
+    "source_audio": "reference_audio/要樂奈(rana)/わたしもしてる。朝活.mp3"
+  },
+  {
+    "id": 158,
+    "audio_file": "158.mp3",
+    "text_file": "158.txt",
+    "text": "わたしもそう",
+    "source_audio": "reference_audio/要樂奈(rana)/わたしもそう.mp3"
+  },
+  {
+    "id": 159,
+    "audio_file": "159.mp3",
+    "text_file": "159.txt",
+    "text": "ん……ひなたぼっこ",
+    "source_audio": "reference_audio/要樂奈(rana)/ん……ひなたぼっこ.mp3"
+  },
+  {
+    "id": 160,
+    "audio_file": "160.mp3",
+    "text_file": "160.txt",
+    "text": "ん、そろそろ帰る",
+    "source_audio": "reference_audio/要樂奈(rana)/ん、そろそろ帰る.mp3"
+  },
+  {
+    "id": 161,
+    "audio_file": "161.mp3",
+    "text_file": "161.txt",
+    "text": "ん、何となく",
+    "source_audio": "reference_audio/要樂奈(rana)/ん、何となく.mp3"
+  },
+  {
+    "id": 162,
+    "audio_file": "162.mp3",
+    "text_file": "162.txt",
+    "text": "ん、楽しい",
+    "source_audio": "reference_audio/要樂奈(rana)/ん、楽しい.mp3"
+  },
+  {
+    "id": 163,
+    "audio_file": "163.mp3",
+    "text_file": "163.txt",
+    "text": "ん、練習おわった。かえる",
+    "source_audio": "reference_audio/要樂奈(rana)/ん、練習おわった。かえる.mp3"
+  },
+  {
+    "id": 164,
+    "audio_file": "164.mp3",
+    "text_file": "164.txt",
+    "text": "ん。りっきーのツケ",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。りっきーのツケ.mp3"
+  },
+  {
+    "id": 165,
+    "audio_file": "165.mp3",
+    "text_file": "165.txt",
+    "text": "ん。わかった",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。わかった.mp3"
+  },
+  {
+    "id": 166,
+    "audio_file": "166.mp3",
+    "text_file": "166.txt",
+    "text": "ん。バイバイ",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。バイバイ.mp3"
+  },
+  {
+    "id": 167,
+    "audio_file": "167.mp3",
+    "text_file": "167.txt",
+    "text": "ん。今よりもっと、楽しくなる",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。今よりもっと、楽しくなる.mp3"
+  },
+  {
+    "id": 168,
+    "audio_file": "168.mp3",
+    "text_file": "168.txt",
+    "text": "ん。感動した",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。感動した.mp3"
+  },
+  {
+    "id": 169,
+    "audio_file": "169.mp3",
+    "text_file": "169.txt",
+    "text": "ん。暗いの、明るいの、色々",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。暗いの、明るいの、色々.mp3"
+  },
+  {
+    "id": 170,
+    "audio_file": "170.mp3",
+    "text_file": "170.txt",
+    "text": "ん。気持ちいいって",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。気持ちいいって.mp3"
+  },
+  {
+    "id": 171,
+    "audio_file": "171.mp3",
+    "text_file": "171.txt",
+    "text": "ん。見せつけた",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。見せつけた.mp3"
+  },
+  {
+    "id": 172,
+    "audio_file": "172.mp3",
+    "text_file": "172.txt",
+    "text": "ん。迷子のライブ",
+    "source_audio": "reference_audio/要樂奈(rana)/ん。迷子のライブ.mp3"
+  },
+  {
+    "id": 173,
+    "audio_file": "173.mp3",
+    "text_file": "173.txt",
+    "text": "ん！まかせて",
+    "source_audio": "reference_audio/要樂奈(rana)/ん！まかせて.mp3"
+  },
+  {
+    "id": 174,
+    "audio_file": "174.mp3",
+    "text_file": "174.txt",
+    "text": "ん？ここ、人いっぱい",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？ここ、人いっぱい.mp3"
+  },
+  {
+    "id": 175,
+    "audio_file": "175.mp3",
+    "text_file": "175.txt",
+    "text": "ん？それじゃ、だめ？",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？それじゃ、だめ？.mp3"
+  },
+  {
+    "id": 176,
+    "audio_file": "176.mp3",
+    "text_file": "176.txt",
+    "text": "ん？ねこと遊んでた",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？ねこと遊んでた.mp3"
+  },
+  {
+    "id": 177,
+    "audio_file": "177.mp3",
+    "text_file": "177.txt",
+    "text": "ん？りっきー、何か隠してる。どいて",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？りっきー、何か隠してる。どいて.mp3"
+  },
+  {
+    "id": 178,
+    "audio_file": "178.mp3",
+    "text_file": "178.txt",
+    "text": "ん？大丈夫",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？大丈夫.mp3"
+  },
+  {
+    "id": 179,
+    "audio_file": "179.mp3",
+    "text_file": "179.txt",
+    "text": "ん？抹茶ソフト食べたい",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？抹茶ソフト食べたい.mp3"
+  },
+  {
+    "id": 180,
+    "audio_file": "180.mp3",
+    "text_file": "180.txt",
+    "text": "ん？時間通り",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？時間通り.mp3"
+  },
+  {
+    "id": 181,
+    "audio_file": "181.mp3",
+    "text_file": "181.txt",
+    "text": "ん？普通に弾けばいい",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？普通に弾けばいい.mp3"
+  },
+  {
+    "id": 182,
+    "audio_file": "182.mp3",
+    "text_file": "182.txt",
+    "text": "ん？聞いてなかった",
+    "source_audio": "reference_audio/要樂奈(rana)/ん？聞いてなかった.mp3"
+  },
+  {
+    "id": 183,
+    "audio_file": "183.mp3",
+    "text_file": "183.txt",
+    "text": "アンコール。早く行こ",
+    "source_audio": "reference_audio/要樂奈(rana)/アンコール。早く行こ.mp3"
+  },
+  {
+    "id": 184,
+    "audio_file": "184.mp3",
+    "text_file": "184.txt",
+    "text": "ギター、弾いていい？",
+    "source_audio": "reference_audio/要樂奈(rana)/ギター、弾いていい？.mp3"
+  },
+  {
+    "id": 185,
+    "audio_file": "185.mp3",
+    "text_file": "185.txt",
+    "text": "ギターのケガはわたしのケガ",
+    "source_audio": "reference_audio/要樂奈(rana)/ギターのケガはわたしのケガ.mp3"
+  },
+  {
+    "id": 186,
+    "audio_file": "186.mp3",
+    "text_file": "186.txt",
+    "text": "ギターも気持ちも、誰にも伝わらない",
+    "source_audio": "reference_audio/要樂奈(rana)/ギターも気持ちも、誰にも伝わらない.mp3"
+  },
+  {
+    "id": 187,
+    "audio_file": "187.mp3",
+    "text_file": "187.txt",
+    "text": "コントラバス、やらないの？",
+    "source_audio": "reference_audio/要樂奈(rana)/コントラバス、やらないの？.mp3"
+  },
+  {
+    "id": 188,
+    "audio_file": "188.mp3",
+    "text_file": "188.txt",
+    "text": "ステージ、予約して",
+    "source_audio": "reference_audio/要樂奈(rana)/ステージ、予約して.mp3"
+  },
+  {
+    "id": 189,
+    "audio_file": "189.mp3",
+    "text_file": "189.txt",
+    "text": "スペースとか",
+    "source_audio": "reference_audio/要樂奈(rana)/スペースとか.mp3"
+  },
+  {
+    "id": 190,
+    "audio_file": "190.mp3",
+    "text_file": "190.txt",
+    "text": "スペース行ってた",
+    "source_audio": "reference_audio/要樂奈(rana)/スペース行ってた.mp3"
+  },
+  {
+    "id": 191,
+    "audio_file": "191.mp3",
+    "text_file": "191.txt",
+    "text": "スマホ……はい",
+    "source_audio": "reference_audio/要樂奈(rana)/スマホ……はい.mp3"
+  },
+  {
+    "id": 192,
+    "audio_file": "192.mp3",
+    "text_file": "192.txt",
+    "text": "ドラム。早く",
+    "source_audio": "reference_audio/要樂奈(rana)/ドラム。早く.mp3"
+  },
+  {
+    "id": 193,
+    "audio_file": "193.mp3",
+    "text_file": "193.txt",
+    "text": "ニラ、とろろ、玉ねぎ、辛いの、酸っぱいの、熱いの",
+    "source_audio": "reference_audio/要樂奈(rana)/ニラ、とろろ、玉ねぎ、辛いの、酸っぱいの、熱いの.mp3"
+  },
+  {
+    "id": 194,
+    "audio_file": "194.mp3",
+    "text_file": "194.txt",
+    "text": "バニラ、チョコ、抹茶……ふうん",
+    "source_audio": "reference_audio/要樂奈(rana)/バニラ、チョコ、抹茶……ふうん.mp3"
+  },
+  {
+    "id": 195,
+    "audio_file": "195.mp3",
+    "text_file": "195.txt",
+    "text": "バンド、やらないの？",
+    "source_audio": "reference_audio/要樂奈(rana)/バンド、やらないの？.mp3"
+  },
+  {
+    "id": 196,
+    "audio_file": "196.mp3",
+    "text_file": "196.txt",
+    "text": "バンドの曲、全部弾ける",
+    "source_audio": "reference_audio/要樂奈(rana)/バンドの曲、全部弾ける.mp3"
+  },
+  {
+    "id": 197,
+    "audio_file": "197.mp3",
+    "text_file": "197.txt",
+    "text": "バンドやる。スコア見せて",
+    "source_audio": "reference_audio/要樂奈(rana)/バンドやる。スコア見せて.mp3"
+  },
+  {
+    "id": 198,
+    "audio_file": "198.mp3",
+    "text_file": "198.txt",
+    "text": "バンド終わり？",
+    "source_audio": "reference_audio/要樂奈(rana)/バンド終わり？.mp3"
+  },
+  {
+    "id": 199,
+    "audio_file": "199.mp3",
+    "text_file": "199.txt",
+    "text": "パフェもらう",
+    "source_audio": "reference_audio/要樂奈(rana)/パフェもらう.mp3"
+  },
+  {
+    "id": 200,
+    "audio_file": "200.mp3",
+    "text_file": "200.txt",
+    "text": "ハァ！ともり、いいヤツ",
+    "source_audio": "reference_audio/要樂奈(rana)/ハァ！ともり、いいヤツ.mp3"
+  },
+  {
+    "id": 201,
+    "audio_file": "201.mp3",
+    "text_file": "201.txt",
+    "text": "ポスターに猫、描きたい",
+    "source_audio": "reference_audio/要樂奈(rana)/ポスターに猫、描きたい.mp3"
+  },
+  {
+    "id": 202,
+    "audio_file": "202.mp3",
+    "text_file": "202.txt",
+    "text": "ポテト……揚げたてカリカリ、おいしそう",
+    "source_audio": "reference_audio/要樂奈(rana)/ポテト……揚げたてカリカリ、おいしそう.mp3"
+  },
+  {
+    "id": 203,
+    "audio_file": "203.mp3",
+    "text_file": "203.txt",
+    "text": "ミラキュラスカーレット",
+    "source_audio": "reference_audio/要樂奈(rana)/ミラキュラスカーレット.mp3"
+  },
+  {
+    "id": 204,
+    "audio_file": "204.mp3",
+    "text_file": "204.txt",
+    "text": "ライブ、次いつ？",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブ、次いつ？.mp3"
+  },
+  {
+    "id": 205,
+    "audio_file": "205.mp3",
+    "text_file": "205.txt",
+    "text": "ライブ。でも、ただのライブじゃない",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブ。でも、ただのライブじゃない.mp3"
+  },
+  {
+    "id": 206,
+    "audio_file": "206.mp3",
+    "text_file": "206.txt",
+    "text": "ライブする",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブする.mp3"
+  },
+  {
+    "id": 207,
+    "audio_file": "207.mp3",
+    "text_file": "207.txt",
+    "text": "ライブないから行ってない",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブないから行ってない.mp3"
+  },
+  {
+    "id": 208,
+    "audio_file": "208.mp3",
+    "text_file": "208.txt",
+    "text": "ライブやる、手伝って",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブやる、手伝って.mp3"
+  },
+  {
+    "id": 209,
+    "audio_file": "209.mp3",
+    "text_file": "209.txt",
+    "text": "ライブやる？",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブやる？.mp3"
+  },
+  {
+    "id": 210,
+    "audio_file": "210.mp3",
+    "text_file": "210.txt",
+    "text": "ライブやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブやろ.mp3"
+  },
+  {
+    "id": 211,
+    "audio_file": "211.mp3",
+    "text_file": "211.txt",
+    "text": "ライブハウスやってた、スペース",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブハウスやってた、スペース.mp3"
+  },
+  {
+    "id": 212,
+    "audio_file": "212.mp3",
+    "text_file": "212.txt",
+    "text": "ライブ感動した。次はいつやる？明日？",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブ感動した。次はいつやる？明日？.mp3"
+  },
+  {
+    "id": 213,
+    "audio_file": "213.mp3",
+    "text_file": "213.txt",
+    "text": "ライブ頑張った。ごほうび、今すぐ",
+    "source_audio": "reference_audio/要樂奈(rana)/ライブ頑張った。ごほうび、今すぐ.mp3"
+  },
+  {
+    "id": 214,
+    "audio_file": "214.mp3",
+    "text_file": "214.txt",
+    "text": "一人で弾くより、もっと",
+    "source_audio": "reference_audio/要樂奈(rana)/一人で弾くより、もっと.mp3"
+  },
+  {
+    "id": 215,
+    "audio_file": "215.mp3",
+    "text_file": "215.txt",
+    "text": "一生あるって思ってた。なくなったけど",
+    "source_audio": "reference_audio/要樂奈(rana)/一生あるって思ってた。なくなったけど.mp3"
+  },
+  {
+    "id": 216,
+    "audio_file": "216.mp3",
+    "text_file": "216.txt",
+    "text": "一緒に、とも――",
+    "source_audio": "reference_audio/要樂奈(rana)/一緒に、とも――.mp3"
+  },
+  {
+    "id": 217,
+    "audio_file": "217.mp3",
+    "text_file": "217.txt",
+    "text": "一緒にライブするの、楽しい",
+    "source_audio": "reference_audio/要樂奈(rana)/一緒にライブするの、楽しい.mp3"
+  },
+  {
+    "id": 218,
+    "audio_file": "218.mp3",
+    "text_file": "218.txt",
+    "text": "丸まって寝るとき、ちょうどいい大きさ",
+    "source_audio": "reference_audio/要樂奈(rana)/丸まって寝るとき、ちょうどいい大きさ.mp3"
+  },
+  {
+    "id": 219,
+    "audio_file": "219.mp3",
+    "text_file": "219.txt",
+    "text": "今日は、背中の気分じゃなかった",
+    "source_audio": "reference_audio/要樂奈(rana)/今日は、背中の気分じゃなかった.mp3"
+  },
+  {
+    "id": 220,
+    "audio_file": "220.mp3",
+    "text_file": "220.txt",
+    "text": "今？そこそこ",
+    "source_audio": "reference_audio/要樂奈(rana)/今？そこそこ.mp3"
+  },
+  {
+    "id": 221,
+    "audio_file": "221.mp3",
+    "text_file": "221.txt",
+    "text": "何するの？",
+    "source_audio": "reference_audio/要樂奈(rana)/何するの？.mp3"
+  },
+  {
+    "id": 222,
+    "audio_file": "222.mp3",
+    "text_file": "222.txt",
+    "text": "何もしない",
+    "source_audio": "reference_audio/要樂奈(rana)/何もしない.mp3"
+  },
+  {
+    "id": 223,
+    "audio_file": "223.mp3",
+    "text_file": "223.txt",
+    "text": "何やってんの？",
+    "source_audio": "reference_audio/要樂奈(rana)/何やってんの？.mp3"
+  },
+  {
+    "id": 224,
+    "audio_file": "224.mp3",
+    "text_file": "224.txt",
+    "text": "友達に似てる。三毛猫",
+    "source_audio": "reference_audio/要樂奈(rana)/友達に似てる。三毛猫.mp3"
+  },
+  {
+    "id": 225,
+    "audio_file": "225.mp3",
+    "text_file": "225.txt",
+    "text": "取引、した",
+    "source_audio": "reference_audio/要樂奈(rana)/取引、した.mp3"
+  },
+  {
+    "id": 226,
+    "audio_file": "226.mp3",
+    "text_file": "226.txt",
+    "text": "大丈夫。猫は気まぐれ",
+    "source_audio": "reference_audio/要樂奈(rana)/大丈夫。猫は気まぐれ.mp3"
+  },
+  {
+    "id": 227,
+    "audio_file": "227.mp3",
+    "text_file": "227.txt",
+    "text": "女の子……",
+    "source_audio": "reference_audio/要樂奈(rana)/女の子…….mp3"
+  },
+  {
+    "id": 228,
+    "audio_file": "228.mp3",
+    "text_file": "228.txt",
+    "text": "好きなの？",
+    "source_audio": "reference_audio/要樂奈(rana)/好きなの？.mp3"
+  },
+  {
+    "id": 229,
+    "audio_file": "229.mp3",
+    "text_file": "229.txt",
+    "text": "好きなものを挟んでいい。何にしよう……そば？",
+    "source_audio": "reference_audio/要樂奈(rana)/好きなものを挟んでいい。何にしよう……そば？.mp3"
+  },
+  {
+    "id": 230,
+    "audio_file": "230.mp3",
+    "text_file": "230.txt",
+    "text": "好きなものを挟んでいい。何にしよう？そば？",
+    "source_audio": "reference_audio/要樂奈(rana)/好きなものを挟んでいい。何にしよう？そば？.mp3"
+  },
+  {
+    "id": 231,
+    "audio_file": "231.mp3",
+    "text_file": "231.txt",
+    "text": "学校とか、公園とか",
+    "source_audio": "reference_audio/要樂奈(rana)/学校とか、公園とか.mp3"
+  },
+  {
+    "id": 232,
+    "audio_file": "232.mp3",
+    "text_file": "232.txt",
+    "text": "完璧。昼寝に使う",
+    "source_audio": "reference_audio/要樂奈(rana)/完璧。昼寝に使う.mp3"
+  },
+  {
+    "id": 233,
+    "audio_file": "233.mp3",
+    "text_file": "233.txt",
+    "text": "弾けた。バンドやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/弾けた。バンドやろ.mp3"
+  },
+  {
+    "id": 234,
+    "audio_file": "234.mp3",
+    "text_file": "234.txt",
+    "text": "待てないからライブやる",
+    "source_audio": "reference_audio/要樂奈(rana)/待てないからライブやる.mp3"
+  },
+  {
+    "id": 235,
+    "audio_file": "235.mp3",
+    "text_file": "235.txt",
+    "text": "思いっきり息、できる",
+    "source_audio": "reference_audio/要樂奈(rana)/思いっきり息、できる.mp3"
+  },
+  {
+    "id": 236,
+    "audio_file": "236.mp3",
+    "text_file": "236.txt",
+    "text": "息するのと、同じくらい当たり前",
+    "source_audio": "reference_audio/要樂奈(rana)/息するのと、同じくらい当たり前.mp3"
+  },
+  {
+    "id": 237,
+    "audio_file": "237.mp3",
+    "text_file": "237.txt",
+    "text": "手当てするのは当たり前",
+    "source_audio": "reference_audio/要樂奈(rana)/手当てするのは当たり前.mp3"
+  },
+  {
+    "id": 238,
+    "audio_file": "238.mp3",
+    "text_file": "238.txt",
+    "text": "抹茶と、お蕎麦が好き",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶と、お蕎麦が好き.mp3"
+  },
+  {
+    "id": 239,
+    "audio_file": "239.mp3",
+    "text_file": "239.txt",
+    "text": "抹茶のおかし、もっと食べる",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶のおかし、もっと食べる.mp3"
+  },
+  {
+    "id": 240,
+    "audio_file": "240.mp3",
+    "text_file": "240.txt",
+    "text": "抹茶アイス？りっきーがくれるの？",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶アイス？りっきーがくれるの？.mp3"
+  },
+  {
+    "id": 241,
+    "audio_file": "241.mp3",
+    "text_file": "241.txt",
+    "text": "抹茶パフェくれる？",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶パフェくれる？.mp3"
+  },
+  {
+    "id": 242,
+    "audio_file": "242.mp3",
+    "text_file": "242.txt",
+    "text": "抹茶パフェ食べてたから平気",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶パフェ食べてたから平気.mp3"
+  },
+  {
+    "id": 243,
+    "audio_file": "243.mp3",
+    "text_file": "243.txt",
+    "text": "抹茶生地に抹茶クリームと抹茶アイスと抹茶チョコ。仕上げにたっぷり抹茶ソース",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶生地に抹茶クリームと抹茶アイスと抹茶チョコ。仕上げにたっぷり抹茶ソース.mp3"
+  },
+  {
+    "id": 244,
+    "audio_file": "244.mp3",
+    "text_file": "244.txt",
+    "text": "抹茶生地に抹茶クリームと抹茶アイスと抹茶チョコ。仕上げにたっぷり抹茶ソース。",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶生地に抹茶クリームと抹茶アイスと抹茶チョコ。仕上げにたっぷり抹茶ソース。.mp3"
+  },
+  {
+    "id": 245,
+    "audio_file": "245.mp3",
+    "text_file": "245.txt",
+    "text": "抹茶食べる",
+    "source_audio": "reference_audio/要樂奈(rana)/抹茶食べる.mp3"
+  },
+  {
+    "id": 246,
+    "audio_file": "246.mp3",
+    "text_file": "246.txt",
+    "text": "撫でないの？",
+    "source_audio": "reference_audio/要樂奈(rana)/撫でないの？.mp3"
+  },
+  {
+    "id": 247,
+    "audio_file": "247.mp3",
+    "text_file": "247.txt",
+    "text": "撫でられたり、毛糸で遊んだり、お菓子もらったりしてるだけ",
+    "source_audio": "reference_audio/要樂奈(rana)/撫でられたり、毛糸で遊んだり、お菓子もらったりしてるだけ.mp3"
+  },
+  {
+    "id": 248,
+    "audio_file": "248.mp3",
+    "text_file": "248.txt",
+    "text": "撫でられたり、毛糸で遊んだり、お菓子もらったりしてるだけ。",
+    "source_audio": "reference_audio/要樂奈(rana)/撫でられたり、毛糸で遊んだり、お菓子もらったりしてるだけ。.mp3"
+  },
+  {
+    "id": 249,
+    "audio_file": "249.mp3",
+    "text_file": "249.txt",
+    "text": "撫でる？猫",
+    "source_audio": "reference_audio/要樂奈(rana)/撫でる？猫.mp3"
+  },
+  {
+    "id": 250,
+    "audio_file": "250.mp3",
+    "text_file": "250.txt",
+    "text": "新顔？",
+    "source_audio": "reference_audio/要樂奈(rana)/新顔？.mp3"
+  },
+  {
+    "id": 251,
+    "audio_file": "251.mp3",
+    "text_file": "251.txt",
+    "text": "日当たり、風通し、匂い……！",
+    "source_audio": "reference_audio/要樂奈(rana)/日当たり、風通し、匂い……！.mp3"
+  },
+  {
+    "id": 252,
+    "audio_file": "252.mp3",
+    "text_file": "252.txt",
+    "text": "早くライブ、したい",
+    "source_audio": "reference_audio/要樂奈(rana)/早くライブ、したい.mp3"
+  },
+  {
+    "id": 253,
+    "audio_file": "253.mp3",
+    "text_file": "253.txt",
+    "text": "早くリング行く",
+    "source_audio": "reference_audio/要樂奈(rana)/早くリング行く.mp3"
+  },
+  {
+    "id": 254,
+    "audio_file": "254.mp3",
+    "text_file": "254.txt",
+    "text": "早く次のライブやりたい。待てない",
+    "source_audio": "reference_audio/要樂奈(rana)/早く次のライブやりたい。待てない.mp3"
+  },
+  {
+    "id": 255,
+    "audio_file": "255.mp3",
+    "text_file": "255.txt",
+    "text": "時間通り",
+    "source_audio": "reference_audio/要樂奈(rana)/時間通り.mp3"
+  },
+  {
+    "id": 256,
+    "audio_file": "256.mp3",
+    "text_file": "256.txt",
+    "text": "楽しかった、お腹すいた、お蕎麦食べたい",
+    "source_audio": "reference_audio/要樂奈(rana)/楽しかった、お腹すいた、お蕎麦食べたい.mp3"
+  },
+  {
+    "id": 257,
+    "audio_file": "257.mp3",
+    "text_file": "257.txt",
+    "text": "楽しかった。またやりたい",
+    "source_audio": "reference_audio/要樂奈(rana)/楽しかった。またやりたい.mp3"
+  },
+  {
+    "id": 258,
+    "audio_file": "258.mp3",
+    "text_file": "258.txt",
+    "text": "楽しかった。バイバイ",
+    "source_audio": "reference_audio/要樂奈(rana)/楽しかった。バイバイ.mp3"
+  },
+  {
+    "id": 259,
+    "audio_file": "259.mp3",
+    "text_file": "259.txt",
+    "text": "欠けてる。それで弾かない方がいい",
+    "source_audio": "reference_audio/要樂奈(rana)/欠けてる。それで弾かない方がいい.mp3"
+  },
+  {
+    "id": 260,
+    "audio_file": "260.mp3",
+    "text_file": "260.txt",
+    "text": "欲しいもの、あった",
+    "source_audio": "reference_audio/要樂奈(rana)/欲しいもの、あった.mp3"
+  },
+  {
+    "id": 261,
+    "audio_file": "261.mp3",
+    "text_file": "261.txt",
+    "text": "毎日。おばあちゃんが鍵閉めるまで、ずっと",
+    "source_audio": "reference_audio/要樂奈(rana)/毎日。おばあちゃんが鍵閉めるまで、ずっと.mp3"
+  },
+  {
+    "id": 262,
+    "audio_file": "262.mp3",
+    "text_file": "262.txt",
+    "text": "洗濯物がぐるぐる回ってる。あれを見るの、面白い",
+    "source_audio": "reference_audio/要樂奈(rana)/洗濯物がぐるぐる回ってる。あれを見るの、面白い.mp3"
+  },
+  {
+    "id": 263,
+    "audio_file": "263.mp3",
+    "text_file": "263.txt",
+    "text": "洗濯物がぐるぐる回ってる。あれを見るの、面白い。",
+    "source_audio": "reference_audio/要樂奈(rana)/洗濯物がぐるぐる回ってる。あれを見るの、面白い。.mp3"
+  },
+  {
+    "id": 264,
+    "audio_file": "264.mp3",
+    "text_file": "264.txt",
+    "text": "準備できた",
+    "source_audio": "reference_audio/要樂奈(rana)/準備できた.mp3"
+  },
+  {
+    "id": 265,
+    "audio_file": "265.mp3",
+    "text_file": "265.txt",
+    "text": "猫、好き？",
+    "source_audio": "reference_audio/要樂奈(rana)/猫、好き？.mp3"
+  },
+  {
+    "id": 266,
+    "audio_file": "266.mp3",
+    "text_file": "266.txt",
+    "text": "猫と遊ぶのも好き",
+    "source_audio": "reference_audio/要樂奈(rana)/猫と遊ぶのも好き.mp3"
+  },
+  {
+    "id": 267,
+    "audio_file": "267.mp3",
+    "text_file": "267.txt",
+    "text": "猫のためのお店、ほしい",
+    "source_audio": "reference_audio/要樂奈(rana)/猫のためのお店、ほしい.mp3"
+  },
+  {
+    "id": 268,
+    "audio_file": "268.mp3",
+    "text_file": "268.txt",
+    "text": "猫の集会、来る？",
+    "source_audio": "reference_audio/要樂奈(rana)/猫の集会、来る？.mp3"
+  },
+  {
+    "id": 269,
+    "audio_file": "269.mp3",
+    "text_file": "269.txt",
+    "text": "疲れた。眠い",
+    "source_audio": "reference_audio/要樂奈(rana)/疲れた。眠い.mp3"
+  },
+  {
+    "id": 270,
+    "audio_file": "270.mp3",
+    "text_file": "270.txt",
+    "text": "眠い？いい場所あるよ",
+    "source_audio": "reference_audio/要樂奈(rana)/眠い？いい場所あるよ.mp3"
+  },
+  {
+    "id": 271,
+    "audio_file": "271.mp3",
+    "text_file": "271.txt",
+    "text": "確かに。危ない",
+    "source_audio": "reference_audio/要樂奈(rana)/確かに。危ない.mp3"
+  },
+  {
+    "id": 272,
+    "audio_file": "272.mp3",
+    "text_file": "272.txt",
+    "text": "禁止だって",
+    "source_audio": "reference_audio/要樂奈(rana)/禁止だって.mp3"
+  },
+  {
+    "id": 273,
+    "audio_file": "273.mp3",
+    "text_file": "273.txt",
+    "text": "空気……びりびり",
+    "source_audio": "reference_audio/要樂奈(rana)/空気……びりびり.mp3"
+  },
+  {
+    "id": 274,
+    "audio_file": "274.mp3",
+    "text_file": "274.txt",
+    "text": "終わり。バンドやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/終わり。バンドやろ.mp3"
+  },
+  {
+    "id": 275,
+    "audio_file": "275.mp3",
+    "text_file": "275.txt",
+    "text": "聞いてなかった",
+    "source_audio": "reference_audio/要樂奈(rana)/聞いてなかった.mp3"
+  },
+  {
+    "id": 276,
+    "audio_file": "276.mp3",
+    "text_file": "276.txt",
+    "text": "聞いてみる",
+    "source_audio": "reference_audio/要樂奈(rana)/聞いてみる.mp3"
+  },
+  {
+    "id": 277,
+    "audio_file": "277.mp3",
+    "text_file": "277.txt",
+    "text": "背中、喜ぶ",
+    "source_audio": "reference_audio/要樂奈(rana)/背中、喜ぶ.mp3"
+  },
+  {
+    "id": 278,
+    "audio_file": "278.mp3",
+    "text_file": "278.txt",
+    "text": "英語の宿題、忘れてた",
+    "source_audio": "reference_audio/要樂奈(rana)/英語の宿題、忘れてた.mp3"
+  },
+  {
+    "id": 279,
+    "audio_file": "279.mp3",
+    "text_file": "279.txt",
+    "text": "行かない。スペースで一生ギター弾く",
+    "source_audio": "reference_audio/要樂奈(rana)/行かない。スペースで一生ギター弾く.mp3"
+  },
+  {
+    "id": 280,
+    "audio_file": "280.mp3",
+    "text_file": "280.txt",
+    "text": "見つけた",
+    "source_audio": "reference_audio/要樂奈(rana)/見つけた.mp3"
+  },
+  {
+    "id": 281,
+    "audio_file": "281.mp3",
+    "text_file": "281.txt",
+    "text": "言うこと聞いたら、いいものくれる",
+    "source_audio": "reference_audio/要樂奈(rana)/言うこと聞いたら、いいものくれる.mp3"
+  },
+  {
+    "id": 282,
+    "audio_file": "282.mp3",
+    "text_file": "282.txt",
+    "text": "調理実習でサンドイッチ作る",
+    "source_audio": "reference_audio/要樂奈(rana)/調理実習でサンドイッチ作る.mp3"
+  },
+  {
+    "id": 283,
+    "audio_file": "283.mp3",
+    "text_file": "283.txt",
+    "text": "買ってく。ハムカツもほしい",
+    "source_audio": "reference_audio/要樂奈(rana)/買ってく。ハムカツもほしい.mp3"
+  },
+  {
+    "id": 284,
+    "audio_file": "284.mp3",
+    "text_file": "284.txt",
+    "text": "迷子のライブ、面白かった",
+    "source_audio": "reference_audio/要樂奈(rana)/迷子のライブ、面白かった.mp3"
+  },
+  {
+    "id": 285,
+    "audio_file": "285.mp3",
+    "text_file": "285.txt",
+    "text": "違う。あんまん",
+    "source_audio": "reference_audio/要樂奈(rana)/違う。あんまん.mp3"
+  },
+  {
+    "id": 286,
+    "audio_file": "286.mp3",
+    "text_file": "286.txt",
+    "text": "部活のお菓子、うまいやつ。もらう",
+    "source_audio": "reference_audio/要樂奈(rana)/部活のお菓子、うまいやつ。もらう.mp3"
+  },
+  {
+    "id": 287,
+    "audio_file": "287.mp3",
+    "text_file": "287.txt",
+    "text": "面白かった。もっとやろ",
+    "source_audio": "reference_audio/要樂奈(rana)/面白かった。もっとやろ.mp3"
+  },
+  {
+    "id": 288,
+    "audio_file": "288.mp3",
+    "text_file": "288.txt",
+    "text": "音もだけど、においも",
+    "source_audio": "reference_audio/要樂奈(rana)/音もだけど、においも.mp3"
+  },
+  {
+    "id": 289,
+    "audio_file": "289.mp3",
+    "text_file": "289.txt",
+    "text": "頑張った。りっきーにご褒美もらう",
+    "source_audio": "reference_audio/要樂奈(rana)/頑張った。りっきーにご褒美もらう.mp3"
+  },
+  {
+    "id": 290,
+    "audio_file": "290.mp3",
+    "text_file": "290.txt",
+    "text": "食べたいときに食べる。幸せ",
+    "source_audio": "reference_audio/要樂奈(rana)/食べたいときに食べる。幸せ.mp3"
+  },
+  {
+    "id": 291,
+    "audio_file": "291.mp3",
+    "text_file": "291.txt",
+    "text": "食べたい時に食べて、寝たい時に寝る",
+    "source_audio": "reference_audio/要樂奈(rana)/食べたい時に食べて、寝たい時に寝る.mp3"
+  }
+]

@@ -1,0 +1,6 @@
+# Copy this file to `local.properties` and adjust the path to your Android SDK.
+#
+# Default macOS location (Android Studio):
+#   /Users/<you>/Library/Android/sdk
+sdk.dir=/Users/<you>/Library/Android/sdk
+

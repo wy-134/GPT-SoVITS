@@ -1,0 +1,625 @@
+[
+  {
+    "id": 1,
+    "audio_file": "1.mp3",
+    "text_file": "1.txt",
+    "text": "……？コンビニの前で説教始めたのを謝ったの？だったらともりんだけじゃなくて、私にも謝ってほしいんだけどー",
+    "source_audio": "reference_audio/Chihaya Aine/……？コンビニの前で説教始めたのを謝ったの？だったらともりんだけじゃなくて、私にも謝ってほしいんだけどー.mp3"
+  },
+  {
+    "id": 2,
+    "audio_file": "2.mp3",
+    "text_file": "2.txt",
+    "text": "あ、そうだ！凛々子さん、これ見てください！お花見の時に迷子のみんなで集合写真を撮ったんです",
+    "source_audio": "reference_audio/Chihaya Aine/あ、そうだ！凛々子さん、これ見てください！お花見の時に迷子のみんなで集合写真を撮ったんです.mp3"
+  },
+  {
+    "id": 3,
+    "audio_file": "3.mp3",
+    "text_file": "3.txt",
+    "text": "あと、衣装のデザインも私がやってるんだ。ブランド名は『あのん東京』！",
+    "source_audio": "reference_audio/Chihaya Aine/あと、衣装のデザインも私がやってるんだ。ブランド名は『あのん東京』！.mp3"
+  },
+  {
+    "id": 4,
+    "audio_file": "4.mp3",
+    "text_file": "4.txt",
+    "text": "あの時は知らない子にからまれて困ってたんですよー。ワーワーよくわかんない文句言われて、ホントもー……",
+    "source_audio": "reference_audio/Chihaya Aine/あの時は知らない子にからまれて困ってたんですよー。ワーワーよくわかんない文句言われて、ホントもー…….mp3"
+  },
+  {
+    "id": 5,
+    "audio_file": "5.mp3",
+    "text_file": "5.txt",
+    "text": "あー……この前のライブの感想。私のギターとか、衣装とか、褒めてくれてる人いないかなーって",
+    "source_audio": "reference_audio/Chihaya Aine/あー……この前のライブの感想。私のギターとか、衣装とか、褒めてくれてる人いないかなーって.mp3"
+  },
+  {
+    "id": 6,
+    "audio_file": "6.mp3",
+    "text_file": "6.txt",
+    "text": "あー、ともりんは作詞終わって疲れてるから、ちょっと寝かせてあげたほうがいいかも……",
+    "source_audio": "reference_audio/Chihaya Aine/あー、ともりんは作詞終わって疲れてるから、ちょっと寝かせてあげたほうがいいかも…….mp3"
+  },
+  {
+    "id": 7,
+    "audio_file": "7.mp3",
+    "text_file": "7.txt",
+    "text": "あー、どの方向に行ったかはわかってるし。まあ、何とかなるでしょ",
+    "source_audio": "reference_audio/Chihaya Aine/あー、どの方向に行ったかはわかってるし。まあ、何とかなるでしょ.mp3"
+  },
+  {
+    "id": 8,
+    "audio_file": "8.mp3",
+    "text_file": "8.txt",
+    "text": "あー、なんかクラスの子が言ってたような……確か、有名なバンドもよく使ってるって！",
+    "source_audio": "reference_audio/Chihaya Aine/あー、なんかクラスの子が言ってたような……確か、有名なバンドもよく使ってるって！.mp3"
+  },
+  {
+    "id": 9,
+    "audio_file": "9.mp3",
+    "text_file": "9.txt",
+    "text": "あー、りっきーは知らないか〜。私、作文得意なんだよね。今回も高評価だったし",
+    "source_audio": "reference_audio/Chihaya Aine/あー、りっきーは知らないか〜。私、作文得意なんだよね。今回も高評価だったし.mp3"
+  },
+  {
+    "id": 10,
+    "audio_file": "10.mp3",
+    "text_file": "10.txt",
+    "text": "いいな〜！綺麗なドレスに、豪華な料理……私も一回くらい連れてってよ〜",
+    "source_audio": "reference_audio/Chihaya Aine/いいな〜！綺麗なドレスに、豪華な料理……私も一回くらい連れてってよ〜.mp3"
+  },
+  {
+    "id": 11,
+    "audio_file": "11.mp3",
+    "text_file": "11.txt",
+    "text": "うん、甘くておいしいよ〜！この時期はこういうかわいいドリンク出てくるから目が離せないよね〜",
+    "source_audio": "reference_audio/Chihaya Aine/うん、甘くておいしいよ〜！この時期はこういうかわいいドリンク出てくるから目が離せないよね〜.mp3"
+  },
+  {
+    "id": 12,
+    "audio_file": "12.mp3",
+    "text_file": "12.txt",
+    "text": "うーん、やっぱこのデザインのほうがいけそうかな？こっちだとりっきーがうるさそうだし……",
+    "source_audio": "reference_audio/Chihaya Aine/うーん、やっぱこのデザインのほうがいけそうかな？こっちだとりっきーがうるさそうだし…….mp3"
+  },
+  {
+    "id": 13,
+    "audio_file": "13.mp3",
+    "text_file": "13.txt",
+    "text": "え、すみみ知らない？最近かなり流行ってるんだけど……２人組のユニットで、すごくかわいくて～",
+    "source_audio": "reference_audio/Chihaya Aine/え、すみみ知らない？最近かなり流行ってるんだけど……２人組のユニットで、すごくかわいくて～.mp3"
+  },
+  {
+    "id": 14,
+    "audio_file": "14.mp3",
+    "text_file": "14.txt",
+    "text": "え〜！優しい～！私、すみみ大好きで、初華ちゃん推しで〜……",
+    "source_audio": "reference_audio/Chihaya Aine/え〜！優しい～！私、すみみ大好きで、初華ちゃん推しで〜…….mp3"
+  },
+  {
+    "id": 15,
+    "audio_file": "15.mp3",
+    "text_file": "15.txt",
+    "text": "えっへへ〜、ありがとうございます！あれ、デザインしたの私なんです",
+    "source_audio": "reference_audio/Chihaya Aine/えっへへ〜、ありがとうございます！あれ、デザインしたの私なんです.mp3"
+  },
+  {
+    "id": 16,
+    "audio_file": "16.mp3",
+    "text_file": "16.txt",
+    "text": "えーっと……『バンドメンバーからのお祝い！家に帰って美味しくいただきまーす』……とかかな？",
+    "source_audio": "reference_audio/Chihaya Aine/えーっと……『バンドメンバーからのお祝い！家に帰って美味しくいただきまーす』……とかかな？.mp3"
+  },
+  {
+    "id": 17,
+    "audio_file": "17.mp3",
+    "text_file": "17.txt",
+    "text": "おお〜、そよりんの勝利〜！てかそよりん、強くない？まだ負けてないよね？",
+    "source_audio": "reference_audio/Chihaya Aine/おお〜、そよりんの勝利〜！てかそよりん、強くない？まだ負けてないよね？.mp3"
+  },
+  {
+    "id": 18,
+    "audio_file": "18.mp3",
+    "text_file": "18.txt",
+    "text": "こういうのを書くときは、どれだけ大きなテーマだったとしてもできるだけ自分の身近なものを主題にして考えると意外とするする書けちゃうんだな〜",
+    "source_audio": "reference_audio/Chihaya Aine/こういうのを書くときは、どれだけ大きなテーマだったとしてもできるだけ自分の身近なものを主題にして考えると意外とするする書けちゃうんだな〜.mp3"
+  },
+  {
+    "id": 19,
+    "audio_file": "19.mp3",
+    "text_file": "19.txt",
+    "text": "ここに住んでる人がみんな来てるのかな？てか、マンションにカフェが入ってるなんてうらやましい〜",
+    "source_audio": "reference_audio/Chihaya Aine/ここに住んでる人がみんな来てるのかな？てか、マンションにカフェが入ってるなんてうらやましい〜.mp3"
+  },
+  {
+    "id": 20,
+    "audio_file": "20.mp3",
+    "text_file": "20.txt",
+    "text": "さっきの、バンドやり直そうってやつ……『みんな』の中に、私が入ってなかったような気がするんだけど",
+    "source_audio": "reference_audio/Chihaya Aine/さっきの、バンドやり直そうってやつ……『みんな』の中に、私が入ってなかったような気がするんだけど.mp3"
+  },
+  {
+    "id": 21,
+    "audio_file": "21.mp3",
+    "text_file": "21.txt",
+    "text": "さっきカウンターの奥から、どんがらがっしゃーん！って派手な音してたけど、大丈夫なのかな？",
+    "source_audio": "reference_audio/Chihaya Aine/さっきカウンターの奥から、どんがらがっしゃーん！って派手な音してたけど、大丈夫なのかな？.mp3"
+  },
+  {
+    "id": 22,
+    "audio_file": "22.mp3",
+    "text_file": "22.txt",
+    "text": "すごい人数集まってましたよね。準備も片付けも大変じゃなかったですか？",
+    "source_audio": "reference_audio/Chihaya Aine/すごい人数集まってましたよね。準備も片付けも大変じゃなかったですか？.mp3"
+  },
+  {
+    "id": 23,
+    "audio_file": "23.mp3",
+    "text_file": "23.txt",
+    "text": "そう言われても……あれっ、そよりん？おーいそよりん！何してるのー？",
+    "source_audio": "reference_audio/Chihaya Aine/そう言われても……あれっ、そよりん？おーいそよりん！何してるのー？.mp3"
+  },
+  {
+    "id": 24,
+    "audio_file": "24.mp3",
+    "text_file": "24.txt",
+    "text": "そう！今度の朝活はおしゃれなカフェで美味しいモーニングをいっぱい食べるんだ～！",
+    "source_audio": "reference_audio/Chihaya Aine/そう！今度の朝活はおしゃれなカフェで美味しいモーニングをいっぱい食べるんだ～！.mp3"
+  },
+  {
+    "id": 25,
+    "audio_file": "25.mp3",
+    "text_file": "25.txt",
+    "text": "そっちが全然止まんないからじゃん！うぅっ、膝めっちゃ擦りむいたぁ～～",
+    "source_audio": "reference_audio/Chihaya Aine/そっちが全然止まんないからじゃん！うぅっ、膝めっちゃ擦りむいたぁ～～.mp3"
+  },
+  {
+    "id": 26,
+    "audio_file": "26.mp3",
+    "text_file": "26.txt",
+    "text": "そのせいで、りっきーずっとイライラしてるじゃん。私に厳しいのはいつも通りだけど、そよさんにも当たり強いし",
+    "source_audio": "reference_audio/Chihaya Aine/そのせいで、りっきーずっとイライラしてるじゃん。私に厳しいのはいつも通りだけど、そよさんにも当たり強いし.mp3"
+  },
+  {
+    "id": 27,
+    "audio_file": "27.mp3",
+    "text_file": "27.txt",
+    "text": "そもそも環境問題ってテーマがお堅いし淡々としてるって言われてもさ〜……",
+    "source_audio": "reference_audio/Chihaya Aine/そもそも環境問題ってテーマがお堅いし淡々としてるって言われてもさ〜…….mp3"
+  },
+  {
+    "id": 28,
+    "audio_file": "28.mp3",
+    "text_file": "28.txt",
+    "text": "そよりん、未だに負けなしか〜。一回でいいからそよりんが負けるの見てみたい",
+    "source_audio": "reference_audio/Chihaya Aine/そよりん、未だに負けなしか〜。一回でいいからそよりんが負けるの見てみたい.mp3"
+  },
+  {
+    "id": 29,
+    "audio_file": "29.mp3",
+    "text_file": "29.txt",
+    "text": "それで、お願いがあるんだけど……ギター、最初はちょっと簡単なのがいいな～って",
+    "source_audio": "reference_audio/Chihaya Aine/それで、お願いがあるんだけど……ギター、最初はちょっと簡単なのがいいな～って.mp3"
+  },
+  {
+    "id": 30,
+    "audio_file": "30.mp3",
+    "text_file": "30.txt",
+    "text": "そんな気ないのに、一生バンドやるって言ったりとか、ニコニコしながら、人のこと利用したりとか",
+    "source_audio": "reference_audio/Chihaya Aine/そんな気ないのに、一生バンドやるって言ったりとか、ニコニコしながら、人のこと利用したりとか.mp3"
+  },
+  {
+    "id": 31,
+    "audio_file": "31.mp3",
+    "text_file": "31.txt",
+    "text": "だから朝の時間を大切にして、１日をもっと充実させるんだ！どう、いいと思わない？",
+    "source_audio": "reference_audio/Chihaya Aine/だから朝の時間を大切にして、１日をもっと充実させるんだ！どう、いいと思わない？.mp3"
+  },
+  {
+    "id": 32,
+    "audio_file": "32.mp3",
+    "text_file": "32.txt",
+    "text": "って思ったけど、やっぱりこっちにしようかな。『基礎をマスターしたあなたに！中級ギター教本』",
+    "source_audio": "reference_audio/Chihaya Aine/って思ったけど、やっぱりこっちにしようかな。『基礎をマスターしたあなたに！中級ギター教本』.mp3"
+  },
+  {
+    "id": 33,
+    "audio_file": "33.mp3",
+    "text_file": "33.txt",
+    "text": "で、これがバンドのSNSアカウントなんですけど、フォローしてもらえると嬉しいな〜なんて……",
+    "source_audio": "reference_audio/Chihaya Aine/で、これがバンドのSNSアカウントなんですけど、フォローしてもらえると嬉しいな〜なんて…….mp3"
+  },
+  {
+    "id": 34,
+    "audio_file": "34.mp3",
+    "text_file": "34.txt",
+    "text": "でも、そんな時も私は前に進もうとしてるんだ、終わりじゃないんだって自分に言い聞かせてたんです",
+    "source_audio": "reference_audio/Chihaya Aine/でも、そんな時も私は前に進もうとしてるんだ、終わりじゃないんだって自分に言い聞かせてたんです.mp3"
+  },
+  {
+    "id": 35,
+    "audio_file": "35.mp3",
+    "text_file": "35.txt",
+    "text": "ともりんが２枚、そよりんが１枚か～。ともりんがんばれ～！",
+    "source_audio": "reference_audio/Chihaya Aine/ともりんが２枚、そよりんが１枚か～。ともりんがんばれ～！.mp3"
+  },
+  {
+    "id": 36,
+    "audio_file": "36.mp3",
+    "text_file": "36.txt",
+    "text": "どれどれ～……やばっ、何これ？ちゃんとキメてるの私だけじゃん！",
+    "source_audio": "reference_audio/Chihaya Aine/どれどれ～……やばっ、何これ？ちゃんとキメてるの私だけじゃん！.mp3"
+  },
+  {
+    "id": 37,
+    "audio_file": "37.mp3",
+    "text_file": "37.txt",
+    "text": "なるほどね〜。それにご両親も忙しいから、毎日送っていくのも大変だもんね",
+    "source_audio": "reference_audio/Chihaya Aine/なるほどね〜。それにご両親も忙しいから、毎日送っていくのも大変だもんね.mp3"
+  },
+  {
+    "id": 38,
+    "audio_file": "38.mp3",
+    "text_file": "38.txt",
+    "text": "はーい。……んー、あの写真どこだっけ。あ、グループチャットのアルバムに入れたっけ？",
+    "source_audio": "reference_audio/Chihaya Aine/はーい。……んー、あの写真どこだっけ。あ、グループチャットのアルバムに入れたっけ？.mp3"
+  },
+  {
+    "id": 39,
+    "audio_file": "39.mp3",
+    "text_file": "39.txt",
+    "text": "へー、SNS……そういうのもあるんだ。そよさん、バンドのことに詳しいんですね！",
+    "source_audio": "reference_audio/Chihaya Aine/へー、SNS……そういうのもあるんだ。そよさん、バンドのことに詳しいんですね！.mp3"
+  },
+  {
+    "id": 40,
+    "audio_file": "40.mp3",
+    "text_file": "40.txt",
+    "text": "ほら、新曲の他にも色々準備あるでしょ？さくっといい感じの曲作ってもらえるとありがたいんだけど……",
+    "source_audio": "reference_audio/Chihaya Aine/ほら、新曲の他にも色々準備あるでしょ？さくっといい感じの曲作ってもらえるとありがたいんだけど…….mp3"
+  },
+  {
+    "id": 41,
+    "audio_file": "41.mp3",
+    "text_file": "41.txt",
+    "text": "ま、あれから全然連絡つかないしねー。りっきーとそよりんは気にしてなさそうだけど",
+    "source_audio": "reference_audio/Chihaya Aine/ま、あれから全然連絡つかないしねー。りっきーとそよりんは気にしてなさそうだけど.mp3"
+  },
+  {
+    "id": 42,
+    "audio_file": "42.mp3",
+    "text_file": "42.txt",
+    "text": "まいちゃんたちはスタジオ練習に行っちゃったし、掲示板の募集だけ見てさっさと帰ろ",
+    "source_audio": "reference_audio/Chihaya Aine/まいちゃんたちはスタジオ練習に行っちゃったし、掲示板の募集だけ見てさっさと帰ろ.mp3"
+  },
+  {
+    "id": 43,
+    "audio_file": "43.mp3",
+    "text_file": "43.txt",
+    "text": "まじ？じゃー私とやる？私、ギターとボーカルやるから、それ以外ならなんでもいいよ",
+    "source_audio": "reference_audio/Chihaya Aine/まじ？じゃー私とやる？私、ギターとボーカルやるから、それ以外ならなんでもいいよ.mp3"
+  },
+  {
+    "id": 44,
+    "audio_file": "44.mp3",
+    "text_file": "44.txt",
+    "text": "まずはベースからだね。このメーカーのやつがプチプラでも崩れにくいし、ウォータープルーフ処方なのにちゃんとトーンアップもできるんだって！",
+    "source_audio": "reference_audio/Chihaya Aine/まずはベースからだね。このメーカーのやつがプチプラでも崩れにくいし、ウォータープルーフ処方なのにちゃんとトーンアップもできるんだって！.mp3"
+  },
+  {
+    "id": 45,
+    "audio_file": "45.mp3",
+    "text_file": "45.txt",
+    "text": "みんな、平均寿命って知ってる？私たちがおばあちゃんになる頃には９０歳とか言われてるんだよ？",
+    "source_audio": "reference_audio/Chihaya Aine/みんな、平均寿命って知ってる？私たちがおばあちゃんになる頃には９０歳とか言われてるんだよ？.mp3"
+  },
+  {
+    "id": 46,
+    "audio_file": "46.mp3",
+    "text_file": "46.txt",
+    "text": "みんながこの間の衣装デザイン気に入ってるならこの次の衣装もこっち系でいってみようかな〜",
+    "source_audio": "reference_audio/Chihaya Aine/みんながこの間の衣装デザイン気に入ってるならこの次の衣装もこっち系でいってみようかな〜.mp3"
+  },
+  {
+    "id": 47,
+    "audio_file": "47.mp3",
+    "text_file": "47.txt",
+    "text": "も〜、冗談だって！でも、雨はまだ止みそうにないし、もう少しいさせてくれない？",
+    "source_audio": "reference_audio/Chihaya Aine/も〜、冗談だって！でも、雨はまだ止みそうにないし、もう少しいさせてくれない？.mp3"
+  },
+  {
+    "id": 48,
+    "audio_file": "48.mp3",
+    "text_file": "48.txt",
+    "text": "もしかして、あいつここのスタッフ？げぇー、また会ったら最悪なんだけど",
+    "source_audio": "reference_audio/Chihaya Aine/もしかして、あいつここのスタッフ？げぇー、また会ったら最悪なんだけど.mp3"
+  },
+  {
+    "id": 49,
+    "audio_file": "49.mp3",
+    "text_file": "49.txt",
+    "text": "やったー！３人とも集合～！そよりん写真撮ってくれるってー",
+    "source_audio": "reference_audio/Chihaya Aine/やったー！３人とも集合～！そよりん写真撮ってくれるってー.mp3"
+  },
+  {
+    "id": 50,
+    "audio_file": "50.mp3",
+    "text_file": "50.txt",
+    "text": "やっぱ、環境問題って言っても色々あるじゃん？私はまず、自分にとって身近なコスメのパッケージを主題に置いて論説を書いたんだよねー",
+    "source_audio": "reference_audio/Chihaya Aine/やっぱ、環境問題って言っても色々あるじゃん？私はまず、自分にとって身近なコスメのパッケージを主題に置いて論説を書いたんだよねー.mp3"
+  },
+  {
+    "id": 51,
+    "audio_file": "51.mp3",
+    "text_file": "51.txt",
+    "text": "やめたいなんて言ってません〜。頑張ろうとは思ってるけど、やっぱり大変だな〜って",
+    "source_audio": "reference_audio/Chihaya Aine/やめたいなんて言ってません〜。頑張ろうとは思ってるけど、やっぱり大変だな〜って.mp3"
+  },
+  {
+    "id": 52,
+    "audio_file": "52.mp3",
+    "text_file": "52.txt",
+    "text": "わーんそよりん、今日は私のことあんまり見ないでくれると助かる〜！",
+    "source_audio": "reference_audio/Chihaya Aine/わーんそよりん、今日は私のことあんまり見ないでくれると助かる〜！.mp3"
+  },
+  {
+    "id": 53,
+    "audio_file": "53.mp3",
+    "text_file": "53.txt",
+    "text": "わ～、テレビで見るより全然キレイ～！２人とも顔ちっちゃーい！",
+    "source_audio": "reference_audio/Chihaya Aine/わ～、テレビで見るより全然キレイ～！２人とも顔ちっちゃーい！.mp3"
+  },
+  {
+    "id": 54,
+    "audio_file": "54.mp3",
+    "text_file": "54.txt",
+    "text": "ん……ギター、どんだけ使ったらそんなになるの？あちこちボロボロだし……ビンテージ？",
+    "source_audio": "reference_audio/Chihaya Aine/ん……ギター、どんだけ使ったらそんなになるの？あちこちボロボロだし……ビンテージ？.mp3"
+  },
+  {
+    "id": 55,
+    "audio_file": "55.mp3",
+    "text_file": "55.txt",
+    "text": "ん〜っ、さっきのライブ、すっごい楽しかった〜！いいもの観れたね〜",
+    "source_audio": "reference_audio/Chihaya Aine/ん〜っ、さっきのライブ、すっごい楽しかった〜！いいもの観れたね〜.mp3"
+  },
+  {
+    "id": 56,
+    "audio_file": "56.mp3",
+    "text_file": "56.txt",
+    "text": "カフェで撮った写真……リアクションたったこれだけ～！？しっかり映えてるし、もっと反応もらえると思ったんだけどな～",
+    "source_audio": "reference_audio/Chihaya Aine/カフェで撮った写真……リアクションたったこれだけ～！？しっかり映えてるし、もっと反応もらえると思ったんだけどな～.mp3"
+  },
+  {
+    "id": 57,
+    "audio_file": "57.mp3",
+    "text_file": "57.txt",
+    "text": "ギター練習してると、結構指先切っちゃうんで、ありがたく使わせてもらってます",
+    "source_audio": "reference_audio/Chihaya Aine/ギター練習してると、結構指先切っちゃうんで、ありがたく使わせてもらってます.mp3"
+  },
+  {
+    "id": 58,
+    "audio_file": "58.mp3",
+    "text_file": "58.txt",
+    "text": "スマホに衣装の参考画像入れてるんだけど〜ほら、こういうのなんてどう？",
+    "source_audio": "reference_audio/Chihaya Aine/スマホに衣装の参考画像入れてるんだけど〜ほら、こういうのなんてどう？.mp3"
+  },
+  {
+    "id": 59,
+    "audio_file": "59.mp3",
+    "text_file": "59.txt",
+    "text": "ダメって……全然意味わかんないんだけど？そりゃ練習来ないけどさ、ほんとに体調悪いのかもしんないし……",
+    "source_audio": "reference_audio/Chihaya Aine/ダメって……全然意味わかんないんだけど？そりゃ練習来ないけどさ、ほんとに体調悪いのかもしんないし…….mp3"
+  },
+  {
+    "id": 60,
+    "audio_file": "60.mp3",
+    "text_file": "60.txt",
+    "text": "チョコレートドリンクの上に、クランベリー味のホイップが乗ってるんだ。トッピングのマシュマロもかわいいでしょ〜？",
+    "source_audio": "reference_audio/Chihaya Aine/チョコレートドリンクの上に、クランベリー味のホイップが乗ってるんだ。トッピングのマシュマロもかわいいでしょ〜？.mp3"
+  },
+  {
+    "id": 61,
+    "audio_file": "61.mp3",
+    "text_file": "61.txt",
+    "text": "二人がOKを出してくれるデザインがないか探してたんです。こういうやつとか、どう思います？",
+    "source_audio": "reference_audio/Chihaya Aine/二人がOKを出してくれるデザインがないか探してたんです。こういうやつとか、どう思います？.mp3"
+  },
+  {
+    "id": 62,
+    "audio_file": "62.mp3",
+    "text_file": "62.txt",
+    "text": "今、いい感じのギターの教本がないか探してたとこなんです。ネットで目星はつけてきたんですけど……",
+    "source_audio": "reference_audio/Chihaya Aine/今、いい感じのギターの教本がないか探してたとこなんです。ネットで目星はつけてきたんですけど…….mp3"
+  },
+  {
+    "id": 63,
+    "audio_file": "63.mp3",
+    "text_file": "63.txt",
+    "text": "今までだって楽奈ちゃん、こんな感じだったじゃん。来たい時に来て、弾きたい時に弾く……みたいな",
+    "source_audio": "reference_audio/Chihaya Aine/今までだって楽奈ちゃん、こんな感じだったじゃん。来たい時に来て、弾きたい時に弾く……みたいな.mp3"
+  },
+  {
+    "id": 64,
+    "audio_file": "64.mp3",
+    "text_file": "64.txt",
+    "text": "今日中に完成させて持ってくって言ってたし、ともりん起こすのはりっきーが来てからにしよっか",
+    "source_audio": "reference_audio/Chihaya Aine/今日中に完成させて持ってくって言ってたし、ともりん起こすのはりっきーが来てからにしよっか.mp3"
+  },
+  {
+    "id": 65,
+    "audio_file": "65.mp3",
+    "text_file": "65.txt",
+    "text": "何これ、夢……？てか、初華ちゃんと知り合いなら言ってよ～！",
+    "source_audio": "reference_audio/Chihaya Aine/何これ、夢……？てか、初華ちゃんと知り合いなら言ってよ～！.mp3"
+  },
+  {
+    "id": 66,
+    "audio_file": "66.mp3",
+    "text_file": "66.txt",
+    "text": "何話すんだろ？トランプしてるってわけでもなさそうだし……何してると思う？",
+    "source_audio": "reference_audio/Chihaya Aine/何話すんだろ？トランプしてるってわけでもなさそうだし……何してると思う？.mp3"
+  },
+  {
+    "id": 67,
+    "audio_file": "67.mp3",
+    "text_file": "67.txt",
+    "text": "円陣……？あ、あ～！あったかもしれないです～……あはは……！",
+    "source_audio": "reference_audio/Chihaya Aine/円陣……？あ、あ～！あったかもしれないです～……あはは……！.mp3"
+  },
+  {
+    "id": 68,
+    "audio_file": "68.mp3",
+    "text_file": "68.txt",
+    "text": "前に買った初心者用の教本はマスターできたので今回はちょっとレベル高いやつを買ってみようかな〜って思ってるんです",
+    "source_audio": "reference_audio/Chihaya Aine/前に買った初心者用の教本はマスターできたので今回はちょっとレベル高いやつを買ってみようかな〜って思ってるんです.mp3"
+  },
+  {
+    "id": 69,
+    "audio_file": "69.mp3",
+    "text_file": "69.txt",
+    "text": "天文部って、不思議ちゃんっていうか、個性的な人が集まりやすいんだねぇ",
+    "source_audio": "reference_audio/Chihaya Aine/天文部って、不思議ちゃんっていうか、個性的な人が集まりやすいんだねぇ.mp3"
+  },
+  {
+    "id": 70,
+    "audio_file": "70.mp3",
+    "text_file": "70.txt",
+    "text": "家の都合で変な時期の入学ですが、よかったら仲良くしてください。よろしくお願いします！",
+    "source_audio": "reference_audio/Chihaya Aine/家の都合で変な時期の入学ですが、よかったら仲良くしてください。よろしくお願いします！.mp3"
+  },
+  {
+    "id": 71,
+    "audio_file": "71.mp3",
+    "text_file": "71.txt",
+    "text": "当日、Afterglowさんにも衣装褒めてもらえたし、やっぱり作ってよかったな〜",
+    "source_audio": "reference_audio/Chihaya Aine/当日、Afterglowさんにも衣装褒めてもらえたし、やっぱり作ってよかったな〜.mp3"
+  },
+  {
+    "id": 72,
+    "audio_file": "72.mp3",
+    "text_file": "72.txt",
+    "text": "新曲、１回しか合わせられてないじゃん！ね〜、あの感じで合ってるの！？",
+    "source_audio": "reference_audio/Chihaya Aine/新曲、１回しか合わせられてないじゃん！ね〜、あの感じで合ってるの！？.mp3"
+  },
+  {
+    "id": 73,
+    "audio_file": "73.mp3",
+    "text_file": "73.txt",
+    "text": "早起きにも少し慣れてきたし、みんなが食べたくなるようなモーニングを作ってみせるから見てて！",
+    "source_audio": "reference_audio/Chihaya Aine/早起きにも少し慣れてきたし、みんなが食べたくなるようなモーニングを作ってみせるから見てて！.mp3"
+  },
+  {
+    "id": 74,
+    "audio_file": "74.mp3",
+    "text_file": "74.txt",
+    "text": "最悪ギターは誰かに譲ってもいいんですけど……でも、やっぱりボーカルはやりたくて～",
+    "source_audio": "reference_audio/Chihaya Aine/最悪ギターは誰かに譲ってもいいんですけど……でも、やっぱりボーカルはやりたくて～.mp3"
+  },
+  {
+    "id": 75,
+    "audio_file": "75.mp3",
+    "text_file": "75.txt",
+    "text": "月ノ森も調理実習あるんだ。やっぱり、高級食材使ったりするの？",
+    "source_audio": "reference_audio/Chihaya Aine/月ノ森も調理実習あるんだ。やっぱり、高級食材使ったりするの？.mp3"
+  },
+  {
+    "id": 76,
+    "audio_file": "76.mp3",
+    "text_file": "76.txt",
+    "text": "楽奈ちゃんのパート入れて、曲を直したのに。ふらっと練習に来たかと思えば、連絡もなく来なかったり",
+    "source_audio": "reference_audio/Chihaya Aine/楽奈ちゃんのパート入れて、曲を直したのに。ふらっと練習に来たかと思えば、連絡もなく来なかったり.mp3"
+  },
+  {
+    "id": 77,
+    "audio_file": "77.mp3",
+    "text_file": "77.txt",
+    "text": "楽奈ちゃんも特に何も言ってなかったし。ま、もともとそういうタイプじゃないのは知ってたけどさー",
+    "source_audio": "reference_audio/Chihaya Aine/楽奈ちゃんも特に何も言ってなかったし。ま、もともとそういうタイプじゃないのは知ってたけどさー.mp3"
+  },
+  {
+    "id": 78,
+    "audio_file": "78.mp3",
+    "text_file": "78.txt",
+    "text": "燈ちゃんは元ボーカルだし、私のギタボと被らないようにしないと……！真ん中は絶対、譲れないし！",
+    "source_audio": "reference_audio/Chihaya Aine/燈ちゃんは元ボーカルだし、私のギタボと被らないようにしないと……！真ん中は絶対、譲れないし！.mp3"
+  },
+  {
+    "id": 79,
+    "audio_file": "79.mp3",
+    "text_file": "79.txt",
+    "text": "燈をバンドに誘ったのか、とかいきなりキレてきて……ほんと訳わかんないですよね～",
+    "source_audio": "reference_audio/Chihaya Aine/燈をバンドに誘ったのか、とかいきなりキレてきて……ほんと訳わかんないですよね～.mp3"
+  },
+  {
+    "id": 80,
+    "audio_file": "80.mp3",
+    "text_file": "80.txt",
+    "text": "確かに、ずっとこうやって雨が止むのを待つのも限界があるよね。そよりん、何か暇つぶしできるものないの？ゲームとか",
+    "source_audio": "reference_audio/Chihaya Aine/確かに、ずっとこうやって雨が止むのを待つのも限界があるよね。そよりん、何か暇つぶしできるものないの？ゲームとか.mp3"
+  },
+  {
+    "id": 81,
+    "audio_file": "81.mp3",
+    "text_file": "81.txt",
+    "text": "私が１番かわいく撮れてる写真は～……よし、これにしよっと！タグは何にする？",
+    "source_audio": "reference_audio/Chihaya Aine/私が１番かわいく撮れてる写真は～……よし、これにしよっと！タグは何にする？.mp3"
+  },
+  {
+    "id": 82,
+    "audio_file": "82.mp3",
+    "text_file": "82.txt",
+    "text": "私はねー、期間限定チョコレートドリンクにしたんだ〜ねー、見てこれ！美味しそうじゃない",
+    "source_audio": "reference_audio/Chihaya Aine/私はねー、期間限定チョコレートドリンクにしたんだ〜ねー、見てこれ！美味しそうじゃない.mp3"
+  },
+  {
+    "id": 83,
+    "audio_file": "83.mp3",
+    "text_file": "83.txt",
+    "text": "私はねー、期間限定チョコレートドリンクにしたんだ〜ねー、見てこれ！美味しそうじゃない？",
+    "source_audio": "reference_audio/Chihaya Aine/私はねー、期間限定チョコレートドリンクにしたんだ〜ねー、見てこれ！美味しそうじゃない？.mp3"
+  },
+  {
+    "id": 84,
+    "audio_file": "84.mp3",
+    "text_file": "84.txt",
+    "text": "私はもー無理だよ……他のバンドみんなすごすぎだし、リハの時ギター弾きながら歌ってる人いたし……",
+    "source_audio": "reference_audio/Chihaya Aine/私はもー無理だよ……他のバンドみんなすごすぎだし、リハの時ギター弾きながら歌ってる人いたし…….mp3"
+  },
+  {
+    "id": 85,
+    "audio_file": "85.mp3",
+    "text_file": "85.txt",
+    "text": "結局、学校の中心どころか、仲間にも入れなくて。日本に戻ってきたんだ",
+    "source_audio": "reference_audio/Chihaya Aine/結局、学校の中心どころか、仲間にも入れなくて。日本に戻ってきたんだ.mp3"
+  },
+  {
+    "id": 86,
+    "audio_file": "86.mp3",
+    "text_file": "86.txt",
+    "text": "練習のたびに、違うパターンの曲弾かされてさ。こっちはがんばってるのに、ダメ出しばっか",
+    "source_audio": "reference_audio/Chihaya Aine/練習のたびに、違うパターンの曲弾かされてさ。こっちはがんばってるのに、ダメ出しばっか.mp3"
+  },
+  {
+    "id": 87,
+    "audio_file": "87.mp3",
+    "text_file": "87.txt",
+    "text": "興味あるとかないとか言ってる場合〜？今はいかに暇をつぶせるかが大事じゃん？",
+    "source_audio": "reference_audio/Chihaya Aine/興味あるとかないとか言ってる場合〜？今はいかに暇をつぶせるかが大事じゃん？.mp3"
+  },
+  {
+    "id": 88,
+    "audio_file": "88.mp3",
+    "text_file": "88.txt",
+    "text": "買い物でこの辺に来てたんだ。で、休憩がてら寄ろっかなって。あ、いつものお願い",
+    "source_audio": "reference_audio/Chihaya Aine/買い物でこの辺に来てたんだ。で、休憩がてら寄ろっかなって。あ、いつものお願い.mp3"
+  },
+  {
+    "id": 89,
+    "audio_file": "89.mp3",
+    "text_file": "89.txt",
+    "text": "買ったもの……じゃないよね？ともりんは、なんでこれをプレゼントしてくれたの？",
+    "source_audio": "reference_audio/Chihaya Aine/買ったもの……じゃないよね？ともりんは、なんでこれをプレゼントしてくれたの？.mp3"
+  }
+]
